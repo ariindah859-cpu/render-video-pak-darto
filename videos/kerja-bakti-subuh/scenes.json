@@ -1,0 +1,285 @@
+{
+ "duration": 96.73,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Kerja Bakti Subuh: still disetujui 13 Des 2026 15:55 WIB, VO multi narator selesai 96,73 dtk (Bodi/Charon/Puck/Zephyr, gemini-3.8-flash-tts), timing RESINKRON ke words.json nyata, kamera kata pemicu slide 0,35 dtk tiba tepat di kata via KB_WARP. TANPA papan payoff/diagram/caption besar, Rp2.700.000 diucapkan saja, kartu kecil JAM 3 PAGI. Hujan garis mesh bukan THREE.Points, dof=0, tanpa partikel serbuk.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 8.68,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd",
+    "water"
+   ],
+   "title": "",
+   "visual": "Warga kerja bakti di pos ronda; 'kerja bakti' slide warga menyapu/mengeruk, 'buku absen' orbit close-up halaman baris Pak Darto kosong, 'saluran' close-up air jernih mengalir",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "kerja-bakti",
+     "t": 2.08
+    },
+    {
+     "id": "buku-absen",
+     "t": 3.18
+    },
+    {
+     "id": "saluran",
+     "t": 6.6
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 8.68,
+   "t1": 15.838,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "'dicatat' orbit close-up pena menulis buku absen, 'tetangga' warga menoleh ke rumah Pak Darto",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dicatat",
+     "t": 11.74
+    },
+    {
+     "id": "tetangga",
+     "t": 15.14
+    }
+   ]
+  },
+  {
+   "id": "eskalasi",
+   "t0": 15.838,
+   "t1": 25.198,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "Tetangga menuduh tangan di pinggang menunjuk rumah Darto ('tidur'), pembawa berkat berjalan melewati pagar Darto ('dilewati')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tidur",
+     "t": 18.96
+    },
+    {
+     "id": "dilewati",
+     "t": 24.38
+    }
+   ]
+  },
+  {
+   "id": "subuh",
+   "t0": 25.198,
+   "t1": 31.505,
+   "type": "process",
+   "mood": "dark",
+   "ambience": [
+    "night",
+    "water"
+   ],
+   "title": "",
+   "visual": "Visual langsung malam: kartu kecil JAM 3 PAGI, jalan kampung gelap kunang-kunang ('jam tiga pagi'), slide ke cahaya senter di saluran ('saluran')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "jam-tiga-pagi",
+     "t": 26.28
+    },
+    {
+     "id": "saluran-senter",
+     "t": 30.96
+    }
+   ]
+  },
+  {
+   "id": "kerja",
+   "t0": 31.505,
+   "t1": 40.655,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "night",
+    "water"
+   ],
+   "title": "",
+   "visual": "'mengeruk' close-up cangkul memotong lumpur utuh sampai lumpur jatuh ke karung, karung berjejer; 'senter' orbit close-up wajah Darto diterangi senter kepala",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "mengeruk",
+     "t": 32.34
+    },
+    {
+     "id": "senter",
+     "t": 39.42
+    }
+   ]
+  },
+  {
+   "id": "luapan",
+   "t0": 40.655,
+   "t1": 48.385,
+   "type": "process",
+   "mood": "tense",
+   "ambience": [
+    "rain",
+    "wind"
+   ],
+   "title": "",
+   "visual": "'demam' Darto di tempat tidur kompres di dahi; 'hujan' efek hujan deras langit gelap; 'meluap' close-up air cokelat meluber, sampah mengapung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "demam",
+     "t": 42.38
+    },
+    {
+     "id": "hujan",
+     "t": 45.52
+    },
+    {
+     "id": "meluap",
+     "t": 46.92
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 48.385,
+   "t1": 65.285,
+   "type": "process",
+   "mood": "wonder",
+   "ambience": [
+    "night",
+    "room"
+   ],
+   "title": "",
+   "visual": "Malam warung lampu hangat; Tetangga heran ('bersih sendiri'), orbit close-up buku bon nama Pak Darto berulang ('buku bon'), baris karung ('karung'), Darto berjalan ke sawah pagi cerah ('sawah')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "bersih-sendiri",
+     "t": 50.4
+    },
+    {
+     "id": "buku-bon",
+     "t": 53.02
+    },
+    {
+     "id": "karung",
+     "t": 54.8
+    },
+    {
+     "id": "sawah",
+     "t": 64.86
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 65.285,
+   "t1": 79.44,
+   "type": "process",
+   "mood": "epic",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "Tumpukan karung lumpur berjejer ('enam puluh meter kubik'), Tetangga terkejut tangan ke mulut saat Rp2.700.000 diucapkan (TANPA papan angka), Darto menunduk tersenyum tipis ('tanpa pernah tahu')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "karung-tumpuk",
+     "t": 68.64
+    },
+    {
+     "id": "angka",
+     "t": 73.06
+    },
+    {
+     "id": "tanpa-tahu",
+     "t": 77.74
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "t0": 79.44,
+   "t1": 88.24,
+   "type": "comparison",
+   "mood": "playful",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "Tetangga tidur siang jam dinding menunjukkan siang ('tidur'), close-up selokan depan rumahnya mampet ('mampet'), pekarangan tergenang Tetangga berlari panik ('pekarangan')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tidur-siang",
+     "t": 83.08
+    },
+    {
+     "id": "mampet",
+     "t": 85.52
+    },
+    {
+     "id": "pekarangan",
+     "t": 87.22
+    }
+   ]
+  },
+  {
+   "id": "penutup",
+   "t0": 88.24,
+   "t1": 96.73,
+   "type": "closing",
+   "mood": "triumphant",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd",
+    "water"
+   ],
+   "title": "",
+   "visual": "Orbit close-up buku absen halaman kosong yang sama ('buku absen'), zoom out dari atas saluran jernih + jalan kampung pagi cerah, Darto berjalan pulang membawa cangkul ('saluran sudah bersih')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "buku-absen",
+     "t": 89.72
+    },
+    {
+     "id": "saluran-bersih",
+     "t": 94.86
+    }
+   ]
+  }
+ ],
+ "music": {
+  "bpm": 96,
+  "key": "D"
+ }
+}
