@@ -1,0 +1,90 @@
+name: render-akuaponik
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-akuaponik
+  cancel-in-progress: false
+env:
+  TOTAL_FRAMES: "3309"
+  CHUNKS: "12"
+jobs:
+  test-segment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install style deps
+        working-directory: styles/2.5d_cartoon
+        run: npm ci
+      - name: Ensure ffmpeg
+        run: ffmpeg -version >/dev/null 2>&1 || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Render test segment (frames 60-179)
+        run: node scripts/chunk.ts --start 60 --frames 120 --out out/test.mp4
+      - name: Extract test frames
+        run: |
+          for t in 0.5 1.5 2.5 3.5; do ffmpeg -y -v error -ss $t -i out/test.mp4 -frames:v 1 out/test-frame-$t.png; done
+          ls -la out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: test-segment
+          path: out/
+          retention-days: 7
+      - name: Publish test result to render-output branch
+        run: |
+          cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git add -A && git commit -qm "test segment frames 60-179"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output
+  render-chunks:
+    needs: test-segment
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install style deps
+        working-directory: styles/2.5d_cartoon
+        run: npm ci
+      - name: Render chunk ${{ matrix.chunk }}
+        run: node scripts/chunk.ts --chunk ${{ matrix.chunk }} --chunks $CHUNKS --total-frames $TOTAL_FRAMES --out out/chunk-${{ matrix.chunk }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: out/
+          retention-days: 7
+  assemble:
+    needs: render-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: chunks
+          merge-multiple: true
+      - name: Ensure ffmpeg
+        run: ffmpeg -version >/dev/null 2>&1 || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Concat chunks + upscale 1080x1920
+        run: |
+          ls -la chunks/
+          for i in $(seq 0 11); do echo "file 'chunks/chunk-$i.mp4'"; done > list.txt
+          mkdir -p out
+          ffmpeg -y -v error -f concat -safe 0 -i list.txt -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -r 30 out/silent-1080.mp4
+          cp chunks/*.timing.json out/ || true
+          ffprobe -v error -show_entries format=duration,size -of csv=p=0 out/silent-1080.mp4
+      - name: Publish silent video to render-output branch
+        run: |
+          cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git add -A && git commit -qm "silent 1080x1920 assembled from 12 chunks"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output
