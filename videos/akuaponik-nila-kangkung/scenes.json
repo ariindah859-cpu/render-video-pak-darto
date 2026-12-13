@@ -1,0 +1,336 @@
+{
+ "duration": 110.31,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Akuaponik Nila+Kangkung: VO MULTI narator direkam 13 Des 2026 (Bodi utama, Darto=Charon, Aku=Puck, Tetangga=Zephyr), durasi 110.31dtk (rekam ulang 13 Des 2026: 13-tetangga+15-bodi payoff model utama gemini-3.8-flash-tts, key pengguna; payoff lebih cepat 3.41dtk). Timing scenes + keys disinkron ke words.json; world-cartoon.ts memakai AK_WARP berjangkar kata pemicu (slide 0.35dtk tiba di kata). TANPA papan payoff/diagram/caption besar, subtitle mengalir saja, kartu HARI KE-25/30 kecil. Dinding bak transparan hanya close-up ikan, ikan makan dari bawah air, riak ikan -> goyangan kangkung sinkron. dof=0, tanpa partikel serbuk. BERHENTI sebelum render penuh (GitHub publik + uji segmen tahap berikut).",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "t0": 0,
+   "t1": 10.64,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "Tetangga panik menunjuk kolam, Darto santai miringkan caping; slide close-up permukaan kolam ('kolam'), orbit close-up kangkung di rakit ('kangkung'), zoom out atas kolam utuh ('dua panen')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "kolam",
+     "t": 1.62
+    },
+    {
+     "id": "kangkung",
+     "t": 4.18
+    },
+    {
+     "id": "dua-panen",
+     "t": 9.34
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "from": 24,
+   "t0": 10.64,
+   "t1": 18.36,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "close-up nila berenang di bawah rakit ('ikan di kolam'), cut petak tanah kosong ('sayur di tanah'), kamera menyamping 90 derajat mengitari Darto",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "ikan",
+     "t": 13.0
+    },
+    {
+     "id": "tanah",
+     "t": 14.9
+    },
+    {
+     "id": "darto",
+     "t": 15.58
+    }
+   ]
+  },
+  {
+   "id": "eskalasi",
+   "from": 39,
+   "t0": 18.36,
+   "t1": 25.6,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "Tetangga kibas tangan panik, close-up air kolam ('meracuni airnya'), close-up nila melompat memecah permukaan ('nila'), Darto angkat telapak tangan ('justru sebaliknya')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "meracuni",
+     "t": 19.68
+    },
+    {
+     "id": "nila",
+     "t": 21.2
+    },
+    {
+     "id": "sebaliknya",
+     "t": 24.54
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "from": 52,
+   "t0": 25.6,
+   "t1": 34.99,
+   "type": "process",
+   "mood": "wonder",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "slide close-up tangan Darto mengangkat rakit ('rakit'), orbit close-up akar putih menjuntai + nila di bawah ('akar kangkung'), close-up daun lebat, Tetangga colek akar ragu",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "rakit",
+     "t": 27.0
+    },
+    {
+     "id": "akar",
+     "t": 28.16
+    },
+    {
+     "id": "daun",
+     "t": 31.56
+    }
+   ]
+  },
+  {
+   "id": "penjelasan",
+   "from": 67,
+   "t0": 34.99,
+   "t1": 44.99,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "zoom out atas seluruh sistem kolam-rakit-pompa ('akuaponik'), close-up ekor nila dekat akar ('limbah ikan'), orbit close-up pompa+pipa ('hemat air'), perbandingan kangkung subur dulu lalu pot kerdil ('dua kali lebih cepat')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "akuaponik",
+     "t": 35.68
+    },
+    {
+     "id": "limbah",
+     "t": 36.52
+    },
+    {
+     "id": "pompa",
+     "t": 39.28
+    },
+    {
+     "id": "cepat",
+     "t": 43.44
+    }
+   ]
+  },
+  {
+   "id": "panen",
+   "from": 88,
+   "t0": 44.99,
+   "t1": 53.29,
+   "type": "process",
+   "mood": "playful",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "kartu kecil HARI KE-25, close-up gunting memotong pucuk kangkung di rakit, close-up pucuk muda ('tumbuh lagi'), kartu HARI KE-30 + Aku angkat dua ikat",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hari25",
+     "t": 46.46
+    },
+    {
+     "id": "potong",
+     "t": 48.94
+    },
+    {
+     "id": "tumbuh",
+     "t": 49.86
+    },
+    {
+     "id": "hari30",
+     "t": 51.96
+    }
+   ]
+  },
+  {
+   "id": "peringatan",
+   "from": 107,
+   "t0": 53.29,
+   "t1": 62.11,
+   "type": "process",
+   "mood": "tense",
+   "ambience": [
+    "night"
+   ],
+   "title": "",
+   "visual": "visual langsung malam: close-up pompa berdenyut + kunang-kunang ('pompa'), pompa berhenti ('listrik mati'), close-up nila megap-megap di permukaan, perbandingan daun segar lalu layu",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pompa",
+     "t": 54.74
+    },
+    {
+     "id": "mati",
+     "t": 58.06
+    },
+    {
+     "id": "megap",
+     "t": 59.74
+    },
+    {
+     "id": "layu",
+     "t": 61.3
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "from": 123,
+   "t0": 62.11,
+   "t1": 90.52,
+   "type": "process",
+   "mood": "epic",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "zoom out atas rakit ('empat meter persegi'), close-up segenggam kangkung, cut berulang ikat kangkung, Tetangga peluk tumpukan ikat ('sembilan puluh enam ikat'), Darto tertawa tangan terangkat (Rp480.000 diucapkan, TANPA papan angka), orbit close-up pelet ditabur ('pakan')",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "rakit",
+     "t": 64.16
+    },
+    {
+     "id": "segenggam",
+     "t": 68.08
+    },
+    {
+     "id": "enam-panen",
+     "t": 73.44
+    },
+    {
+     "id": "ikat",
+     "t": 77.5
+    },
+    {
+     "id": "payoff",
+     "t": 80.82
+    },
+    {
+     "id": "pakan",
+     "t": 86.93
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "from": 194,
+   "t0": 90.52,
+   "t1": 102.36,
+   "type": "comparison",
+   "mood": "playful",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "Tetangga angkat ember merah sombong ('ember'), close-up air jernih ('air bersih'), perbandingan daun hijau sehat lalu daun kuning layu ('menguning'), Tetangga sedih tangan ke mata, Aku tepuk bahu",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "ember",
+     "t": 92.98
+    },
+    {
+     "id": "bersih",
+     "t": 93.83
+    },
+    {
+     "id": "menguning",
+     "t": 97.69
+    },
+    {
+     "id": "sedih",
+     "t": 100.89
+    }
+   ]
+  },
+  {
+   "id": "penutup",
+   "from": 216,
+   "t0": 102.36,
+   "t1": 110.31,
+   "type": "closing",
+   "mood": "triumphant",
+   "ambience": [
+    "wind",
+    "forest",
+    "water"
+   ],
+   "title": "",
+   "visual": "zoom out atas pekarangan kolam di tengah ('permukaan kosong'), slide close-up genteng merah ('genteng'), Darto tertawa, Tetangga usap dagu menatap genteng, Aku kedip deadpan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pekarangan",
+     "t": 102.55
+    },
+    {
+     "id": "genteng",
+     "t": 107.67
+    }
+   ]
+  }
+ ],
+ "music": {
+  "bpm": 96,
+  "key": "D"
+ }
+}
