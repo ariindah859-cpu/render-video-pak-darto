@@ -1,0 +1,276 @@
+{
+ "duration": 102.68,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Biopori VO multi narator selesai 13 Des 2026 (102,68 dtk), timing resinkron ke words.json, BP_WARP di world-cartoon.ts slide 0,35 tiba tepat di kata pemicu. TANPA papan payoff/diagram/caption besar, Rp440.000 diucapkan Bodi, kartu kecil HARI KE-30. Hujan garis mesh bukan THREE.Points, dof=0, tanpa partikel serbuk.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 10.7,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "'becek' genangan halaman, 'melubangi' bor utuh tanah terangkat, 'dua puluh lubang' aerial titik lubang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "becek",
+     "t": 2.1
+    },
+    {
+     "id": "melubangi",
+     "t": 6.8
+    },
+    {
+     "id": "dua-puluh-lubang",
+     "t": 7.94
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 10.7,
+   "t1": 22.38,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "'milik bersama' Tetangga menunjuk halaman, 'lubang' orbit mulut lubang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "milik-bersama",
+     "t": 11.62
+    },
+    {
+     "id": "lubang",
+     "t": 21.5
+    }
+   ]
+  },
+  {
+   "id": "eskalasi",
+   "t0": 22.38,
+   "t1": 29.88,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "'empat lubang' bor titik lain, 'harta karun' Tetangga melotot",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "empat-lubang",
+     "t": 24.2
+    },
+    {
+     "id": "harta-karun",
+     "t": 28.26
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 29.88,
+   "t1": 35.89,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'biopori' mulut lubang berdaun, 'daun gugur' segenggam daun masuk lubang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "biopori",
+     "t": 32.0
+    },
+    {
+     "id": "daun-gugur",
+     "t": 33.7
+    }
+   ]
+  },
+  {
+   "id": "penjelasan",
+   "t0": 35.89,
+   "t1": 51.22,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest",
+    "rain"
+   ],
+   "title": "",
+   "visual": "'sepuluh sentimeter' orbit mulut lubang, potongan tanah kedalaman+akar, 'air hujan' aliran masuk lubang, genangan menyusut",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sepuluh-sentimeter",
+     "t": 37.26
+    },
+    {
+     "id": "bidang-resapan",
+     "t": 40.74
+    },
+    {
+     "id": "air-hujan",
+     "t": 46.62
+    },
+    {
+     "id": "seratus-delapan-puluh-liter",
+     "t": 47.54
+    }
+   ]
+  },
+  {
+   "id": "hujan",
+   "t0": 51.22,
+   "t1": 60.83,
+   "type": "process",
+   "mood": "happy",
+   "ambience": [
+    "rain",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "'hujan' anak berteduh teras, 'kering' halaman kering anak bermain",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hujan",
+     "t": 51.3
+    },
+    {
+     "id": "kering",
+     "t": 57.84
+    }
+   ]
+  },
+  {
+   "id": "peringatan",
+   "t0": 60.83,
+   "t1": 69.96,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'diisi daun' daun dipadatkan bagus dulu, 'mampet' lubang kosong keruh jelek",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "diisi-daun",
+     "t": 63.48
+    },
+    {
+     "id": "mampet",
+     "t": 66.42
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 69.96,
+   "t1": 83.94,
+   "type": "process",
+   "mood": "happy",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "kartu HARI KE-30, 'kompos' ember kompos, 'delapan puluh kilogram' karung berjejer, angka diucapkan Tetangga terkejut, tanpa papan angka",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "kompos",
+     "t": 72.9
+    },
+    {
+     "id": "delapan-puluh-kilogram",
+     "t": 76.8
+    },
+    {
+     "id": "empat-ratus-empat-puluh-ribu",
+     "t": 79.64
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "t0": 83.94,
+   "t1": 94.83,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'sampah plastik' kantung masuk lubang, 'dicor semen' semen menutup mulut, 'becek' genangan Tetangga panik",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sampah-plastik",
+     "t": 87.56
+    },
+    {
+     "id": "dicor-semen",
+     "t": 89.56
+    },
+    {
+     "id": "becek",
+     "t": 92.64
+    }
+   ]
+  },
+  {
+   "id": "penutup",
+   "t0": 94.83,
+   "t1": 102.68,
+   "type": "closing",
+   "mood": "happy",
+   "ambience": [
+    "wind",
+    "forest",
+    "crowd"
+   ],
+   "title": "",
+   "visual": "'cepat kering' anak bermain, 'tanah bekerja' cacing di mulut lubang, zoom out sekolah+kelapa",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "cepat-kering",
+     "t": 96.06
+    },
+    {
+     "id": "tanah-bekerja",
+     "t": 101.32
+    }
+   ]
+  }
+ ]
+}
