@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "st-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: Tetangga membakar sabut+tempurung"
+  },
+  {
+   "duration": 4,
+   "id": "st-reveal",
+   "snap": [
+    2
+   ],
+   "title": "Reveal: drum arang tertutup"
+  },
+  {
+   "duration": 4,
+   "id": "st-xray",
+   "snap": [
+    2
+   ],
+   "title": "Penjelasan: X-ray isi drum arang"
+  },
+  {
+   "duration": 4,
+   "id": "st-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff: karung sabut + arang, Tetangga terkejut"
+  },
+  {
+   "duration": 4,
+   "id": "st-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist: karung sabut berjamur, Tetangga panik"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
