@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "ml-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: Darto melempar daun kelapa, Tetangga curiga sesaji"
+  },
+  {
+   "duration": 4,
+   "id": "ml-reveal",
+   "snap": [
+    2
+   ],
+   "title": "Reveal: rumpon hanyut daun kelapa + kantong umpan"
+  },
+  {
+   "duration": 4,
+   "id": "ml-bawah-air",
+   "snap": [
+    2
+   ],
+   "title": "Bawah air: ikan kecil berkumpul di daun, layur datang"
+  },
+  {
+   "duration": 4,
+   "id": "ml-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff: timbangan layur dermaga, tanpa papan angka"
+  },
+  {
+   "duration": 4,
+   "id": "ml-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist: daun Tetangga hanyut balik, ikan tidak berkumpul"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
