@@ -16,7 +16,17 @@ const ML: {
 const ML_DARTO = { jacket: "#4a7c3f", pants: "#7a5230", boots: "#ffe2c2", hat: "hair", cap: "#8a8a8a", hair: "#8a8a8a", skin: "#ffe2c2" };
 const ML_AKU = { jacket: "#15803d", pants: "#1e3a5f", boots: "#ffe2c2", hat: "cap", cap: "#15803d", hair: "#1a1a1a", skin: "#ffe2c2" };
 const ML_TETANGGA = { jacket: "#a84a24", pants: "#263238", boots: "#ffe2c2", hat: "cap", cap: "#7a2e22", hair: "#1a1a1a", skin: "#ffe2c2" };
-type MlFront = { expr?: string; mode?: string; wave?: number; tilt?: number; headTilt?: number; look?: number; phase?: number; scale?: number };
+type MlFront = { expr?: string; mode?: string; wave?: number; tilt?: number; headTilt?: number; look?: number; phase?: number; scale?: number; boatRoll?: number };
+// Koreksi pengguna 14 Des 23:38 WIB: SEMUA benda di perahu (kotak, ember/
+// keranjang, daun, joran) + karakter ikut bergoyang naik-turun mengikuti
+// badan perahu. Prop di-parent ke grup perahu (koordinat lokal dek);
+// karakter kartu diposisikan lewat transform perahu yang sama persis
+// (posisi + rotasi x/z + yaw + skala) tiap frame.
+const mlBoatPoint = (boat: THREE.Group, local: P3): P3 => {
+  const v = new THREE.Vector3(local[0], local[1], local[2])
+    .multiplyScalar(boat.scale.x).applyEuler(boat.rotation).add(boat.position);
+  return [v.x, v.y, v.z];
+};
 const mlClamp01 = (x: number) => Math.min(1, Math.max(0, x));
 const mlSmooth = (x: number) => { const u = mlClamp01(x); return u * u * (3 - 2 * u); };
 const mlLerp = (a: number, b: number, u: number) => a + (b - a) * u;
@@ -688,15 +698,16 @@ const mlInit = (w: World) => {
   // ---- PERAHU Darto + Tetangga mengapung kontak air ----
   const boatD = mlBoat(M, M.hullD, 1); boatD.position.set(-2.3, 0.02, -2.6); boatD.rotation.y = 0.10; st.add(boatD); ML.boatD = boatD;
   const boatT = mlBoat(M, M.hullT, 0.88); boatT.position.set(4.1, 0.02, -3.6); boatT.rotation.y = -0.16; st.add(boatT); ML.boatT = boatT;
-  // daun kelapa tumpukan di perahu Darto + kotak umpan Tetangga
-  const leafPile = mlFrondBundle(M, 6, 1.25, 0.48); leafPile.position.set(-3.45, 0.92, -2.72); leafPile.rotation.z = 0.10; ML.leafPile = leafPile; st.add(leafPile);
+  // daun kelapa tumpukan di perahu Darto + kotak umpan Tetangga:
+  // anak grup perahu (lokal dek) agar ikut goyangan badan perahu persis
+  const leafPile = mlFrondBundle(M, 6, 1.25, 0.48); leafPile.position.set(-1.132, 0.90, -0.234); leafPile.rotation.z = 0.10; ML.leafPile = leafPile; boatD.add(leafPile);
   const baitBox = new THREE.Group();
   const bb = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.42, 0.60), CT.mat("ml-baitbox", "#3a7ca8"));
   bb.position.y = 0.21; bb.castShadow = true; baitBox.add(bb);
   const bbLid = new THREE.Mesh(new THREE.BoxGeometry(0.92, 0.09, 0.66), CT.mat("ml-baitbox-lid", "#f2e3b8"));
   bbLid.position.y = 0.46; baitBox.add(bbLid);
   for (let i = 0; i < 4; i++) { const f = mlFish(M, 0.55); f.position.set(-0.22 + i * 0.15, 0.52, 0); f.rotation.z = 0.25; baitBox.add(f); }
-  baitBox.position.set(3.35, 0.58, -3.35); baitBox.rotation.y = -0.16; st.add(baitBox);
+  baitBox.position.set(-0.796, 0.636, 0.416); baitBox.scale.setScalar(1 / 0.88); boatT.add(baitBox);
   // ---- RUMPON HANYUT permukaan: pelampung, rangka, daun menjuntai, kantong ----
   const rumpon = new THREE.Group();
   const floatBall = new THREE.Mesh(new THREE.SphereGeometry(0.42, 16, 12), M.float);
@@ -774,7 +785,7 @@ const mlInit = (w: World) => {
   const basketFull = mlBasket(M, 11, 1.15); basketFull.position.set(-1.7, 0.67, -7.15); st.add(basketFull);
   const basketFull2 = mlBasket(M, 8, 1.0); basketFull2.position.set(-0.55, 0.67, -7.55); st.add(basketFull2);
   const basketFew = mlBasket(M, 2, 1.05); basketFew.position.set(2.35, 0.67, -7.25); st.add(basketFew);
-  const basketEmpty = mlBasket(M, 0, 1.0); basketEmpty.position.set(5.15, 0.58, -3.05); basketEmpty.rotation.y = -0.16; st.add(basketEmpty);
+  const basketEmpty = mlBasket(M, 0, 1.0); basketEmpty.position.set(1.278, 0.636, 0.427); basketEmpty.scale.setScalar(1 / 0.88); boatT.add(basketEmpty);
   const scaleG = new THREE.Group();
   const sBase = new THREE.Mesh(new THREE.BoxGeometry(0.72, 0.16, 0.55), CT.mat("ml-scale", "#c23b2e")); sBase.position.y = 0.08; scaleG.add(sBase);
   const sPost = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.85, 8), M.motor); sPost.position.set(-0.24, 0.55, 0); scaleG.add(sPost);
@@ -796,7 +807,7 @@ const mlInit = (w: World) => {
   const line = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 1.9, 5), M.floatWhite);
   line.position.set(1.55, 0.55, 0); line.rotation.z = 0.16; rodFish.add(line);
   const caught = mlFish(M, 1.05, true); caught.position.set(1.72, -0.42, 0); caught.rotation.z = -1.15; rodFish.add(caught);
-  rodFish.position.set(-1.15, 1.15, -2.35); st.add(rodFish); ML.rodFish = rodFish;
+  rodFish.position.set(1.119, 1.13, 0.364); ML.boatD!.add(rodFish); ML.rodFish = rodFish;
   // rompi pelampung oranye (beat keselamatan, mengikuti Darto)
   const vest = new THREE.Group();
   for (const sgn of [-1, 1]) {
@@ -907,7 +918,7 @@ const mlPoseWorld = (t: number) => {
   const bobD = 0.075 * Math.sin(t * 1.7), bobT = 0.075 * Math.sin(t * 1.7 + 1.4);
   if (ML.boatD) { ML.boatD.position.y = 0.02 + bobD; ML.boatD.rotation.z = 0.030 * Math.sin(t * 1.7 + 0.5); ML.boatD.rotation.x = 0.020 * Math.sin(t * 1.35); }
   if (ML.boatT) { ML.boatT.position.y = 0.02 + bobT; ML.boatT.rotation.z = 0.032 * Math.sin(t * 1.7 + 1.9); ML.boatT.rotation.x = 0.020 * Math.sin(t * 1.35 + 1.2); }
-  if (ML.leafPile) ML.leafPile.position.y = 0.92 + bobD;
+  // leafPile/baitBox/basketEmpty/rodFish anak grup perahu: ikut goyangan otomatis
   if (ML.rumpon) {
     ML.rumpon.position.y = 0.02 + 0.085 * Math.sin(t * 1.9 + 0.6);
     ML.rumpon.rotation.z = 0.045 * Math.sin(t * 1.6);
@@ -952,7 +963,7 @@ const mlPoseWorld = (t: number) => {
   if (ML.cloud) { ML.cloud.visible = safety; ML.cloud.position.x = -1.5 + 0.35 * Math.sin(t * 0.7); }
   if (ML.rodFish) {
     ML.rodFish.visible = (t >= 39.87 && t < 42.82) || t >= 95.32;
-    ML.rodFish.position.y = 1.15 + bobD + (t >= 95.32 ? 0.10 * Math.abs(Math.sin(t * 3)) : 0);
+    ML.rodFish.position.y = 1.13 + (t >= 95.32 ? 0.10 * Math.abs(Math.sin(t * 3)) : 0);
     ML.rodFish.rotation.z = 0.05 * Math.sin(t * 3.4);
   }
   if (ML.twistLeaf) {
@@ -986,7 +997,6 @@ const mlFrame = (t: number) => {
   const c = mlCam(t);
   st.look(c.pos, c.tgt, c.fov, c.roll);
   st.dof(0);
-  const bobD = 0.075 * Math.sin(t * 1.7), bobT = 0.075 * Math.sin(t * 1.7 + 1.4);
   const place = (id: number, who: typeof ML_DARTO, at: P3, o: MlFront = {}, hopY = 0) => {
     st.person({
       id, who, at: [at[0], at[1] + hopY, at[2]], scale: o.scale ?? 1,
@@ -998,22 +1008,23 @@ const mlFrame = (t: number) => {
     if (id === 2 && ML.caping) {
       ML.caping.visible = at[0] < 10;
       ML.caping.position.set(at[0], 1.78 + at[1] + hopY, at[2]);
-      ML.caping.rotation.z = 0.06 + 0.04 * Math.sin(t * 2.1) + (o.tilt ?? 0) * 0.012;
+      ML.caping.rotation.z = 0.06 + 0.04 * Math.sin(t * 2.1) + (o.tilt ?? 0) * 0.012 + (o.boatRoll ?? 0);
     }
     if (id === 2 && ML.vest) {
       ML.vest.visible = t >= 42.82 && t < 50.33;
       ML.vest.position.set(at[0], at[1] + 0.92 + hopY, at[2]);
-      ML.vest.rotation.z = (o.tilt ?? 0) * 0.012;
+      ML.vest.rotation.z = (o.tilt ?? 0) * 0.012 + (o.boatRoll ?? 0);
     }
   };
   const hide: P3 = [20, -8, -20];
   // Darto: perahu -> dermaga payoff -> perahu penutup; bawah air disembunyikan
   if (t >= 25.6 && t < 39.87) place(2, ML_DARTO, hide, { scale: 0.01 });
   else if (t >= 50.78 && t < 83.98) place(2, ML_DARTO, [-2.35, 0.67, -6.95], { expr: t >= 75.36 ? "grin" : "smile", wave: mlSweep(t, 50.78, 83.98, 7, 0.66, 0.24), tilt: 4 * Math.sin(t * 3), headTilt: mlNod(t, 76, 6), look: 1 }, 0.03 * Math.abs(Math.sin(t * 7)));
-  else place(2, ML_DARTO, [-2.35, 0.62 + bobD, -2.6], {
+  else place(2, ML_DARTO, mlBoatPoint(ML.boatD!, [-0.05, 0.60, -0.005]), {
     expr: t < 15.51 ? "smile_closed" : t >= 42.82 && t < 50.33 ? "stern" : "grin",
     wave: t >= 42.82 && t < 50.33 ? 0.90 : mlSweep(t, 0, 100.31, 6, 0.66, 0.24),
-    tilt: -4 + 3 * Math.sin(t * 3.2), headTilt: 6, look: 1,
+    tilt: -4 + 3 * Math.sin(t * 3.2) + ML.boatD!.rotation.z * 57.3, headTilt: 6, look: 1,
+    boatRoll: ML.boatD!.rotation.z,
   });
   // Aku: dermaga / samping Darto; bawah air disembunyikan
   if (t >= 25.6 && t < 39.87) place(1, ML_AKU, hide, { scale: 0.01 });
@@ -1025,10 +1036,11 @@ const mlFrame = (t: number) => {
     expr: t >= 75.36 ? "shock" : "dazed", wave: t >= 75.36 ? 0.48 + 0.06 * Math.sin(t * 9) : 0.5 + 0.14 * Math.sin(t * 4),
     tilt: -5, headTilt: -9, look: -1,
   }, t >= 75.36 ? mlHop(t, 75.9, 76.55, 0.13) : 0);
-  else place(3, ML_TETANGGA, [4.15, 0.56 + bobT, -3.55], {
+  else place(3, ML_TETANGGA, mlBoatPoint(ML.boatT!, [0.065, 0.614, 0.047]), {
     expr: t < 6.9 ? "stern" : t >= 92.62 ? "shock" : t >= 83.98 ? "grin" : "nervous",
     wave: t >= 92.62 ? 0.5 + 0.42 * Math.sin(t * 13) : mlSweep(t, 0, 92.62, 7, 0.68, 0.24),
-    tilt: t >= 92.62 ? 6 * Math.sin(t * 10) : -5, headTilt: t >= 92.62 ? 7 : -7, look: -1,
+    tilt: (t >= 92.62 ? 6 * Math.sin(t * 10) : -5) + ML.boatT!.rotation.z * 57.3,
+    headTilt: t >= 92.62 ? 7 : -7, look: -1, boatRoll: ML.boatT!.rotation.z,
   }, t >= 92.62 ? mlHop(t, 93.2, 93.85, 0.14) + mlHop(t, 94.6, 95.25, 0.14) : 0);
 };
 CT.shots([
