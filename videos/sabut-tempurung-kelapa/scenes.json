@@ -1,0 +1,262 @@
+{
+ "duration": 98.97,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Sabut-tempurung VO multi narator SELESAI rekam ulang model utama semua segmen 14 Des 2026 (98.97 dtk), timing resinkron ke words.json (201 kata naskah asli), ST_WARP slide 0,35 tiba tepat di kata pemicu; X-ray drum pada 'membatasi udara' 30,32; payoff 'lima ratus...' 70,32. TANPA papan payoff/diagram/caption besar. Tanpa THREE.Points, dof=0.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 9.16,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'membakar' tumpukan sabut+tempurung menyala pekarangan Tetangga, 'mengumpulkannya' Darto panggul karung sabut",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "membakar",
+     "t": 0.9
+    },
+    {
+     "id": "mengumpulkannya",
+     "t": 4.74
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 9.16,
+   "t1": 14.95,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'sampah' Tetangga menunjuk tumpukan limbah menuduh, Darto tenang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sampah",
+     "t": 9.36
+    }
+   ]
+  },
+  {
+   "id": "eskalasi",
+   "t0": 14.95,
+   "t1": 22.75,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'sepuluh pohon' aerial deretan kelapa, 'seribu butir' karung-karung sabut + jemuran",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sepuluh-pohon",
+     "t": 16.44
+    },
+    {
+     "id": "seribu-butir",
+     "t": 20.96
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 22.75,
+   "t1": 29.54,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'jemur' sabut di jemuran dibalik, 'drum ini' orbit drum arang tertutup",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "jemur",
+     "t": 23.52
+    },
+    {
+     "id": "drum-ini",
+     "t": 28.42
+    }
+   ]
+  },
+  {
+   "id": "penjelasan",
+   "t0": 29.54,
+   "t1": 41.56,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'drum tertutup membatasi udara' kamera slide cepat close-up drum lalu dinding drum transparan X-ray memperlihatkan tempurung membara jadi arang hitam di dalam (tanpa label diagram), 'arang hitam' close-up arang di tangan, 'media tanam' karung sabut kering",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "drum-tertutup-membatasi-udara",
+     "t": 30.32
+    },
+    {
+     "id": "arang-hitam",
+     "t": 33.98
+    },
+    {
+     "id": "media-tanam",
+     "t": 39.04
+    }
+   ]
+  },
+  {
+   "id": "peringatan",
+   "t0": 41.56,
+   "t1": 49.3,
+   "type": "process",
+   "mood": "calm",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'disiram air' ember dijauhkan dari drum, 'kering' sabut jemuran diremas; tanpa caption besar",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "disiram-air",
+     "t": 42.2
+    },
+    {
+     "id": "kering",
+     "t": 47.54
+    }
+   ]
+  },
+  {
+   "id": "bukti",
+   "t0": 49.3,
+   "t1": 59.07,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'empat ratus gram' sabut satu butir, 'seratus lima puluh gram' tempurung utuh, 'seribu butir' zoom out karung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "empat-ratus-gram",
+     "t": 51.12
+    },
+    {
+     "id": "seratus-lima-puluh-gram",
+     "t": 53.58
+    },
+    {
+     "id": "seribu-butir",
+     "t": 56.66
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 59.07,
+   "t1": 76.49,
+   "type": "process",
+   "mood": "happy",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'sabut kering' karung sabut, 'arang' karung arang hitam, angka diucapkan Tetangga terkejut, tanpa papan angka",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sabut-kering",
+     "t": 60.24
+    },
+    {
+     "id": "arang",
+     "t": 65.16
+    },
+    {
+     "id": "lima-ratus-delapan-puluh-dua-ribu",
+     "t": 70.32
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "t0": 76.49,
+   "t1": 90.65,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'dibakar terbuka' tumpukan menyala, 'disiram air' ember menyiram asap mengepul, 'berjamur' karung sabut basah Tetangga panik",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dibakar-terbuka",
+     "t": 78.62
+    },
+    {
+     "id": "disiram-air",
+     "t": 80.28
+    },
+    {
+     "id": "berjamur",
+     "t": 87.14
+    }
+   ]
+  },
+  {
+   "id": "penutup",
+   "t0": 90.65,
+   "t1": 98.97,
+   "type": "closing",
+   "mood": "happy",
+   "ambience": [
+    "wind",
+    "forest"
+   ],
+   "title": "",
+   "visual": "'abu' close-up abu bakaran, 'jadi uang' karung sabut+arang Darto, wide bookend pekarangan pengolahan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "abu",
+     "t": 92.58
+    },
+    {
+     "id": "jadi-uang",
+     "t": 94.64
+    }
+   ]
+  }
+ ]
+}
