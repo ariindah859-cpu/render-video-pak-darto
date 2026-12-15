@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "rk-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: wide sawah garis bunga Darto+Aku"
+  },
+  {
+   "duration": 4,
+   "id": "rk-musuh",
+   "snap": [
+    2
+   ],
+   "title": "Musuh alami: kenikir laba-laba kepik tawon parasit CU"
+  },
+  {
+   "duration": 4,
+   "id": "rk-wereng",
+   "snap": [
+    2
+   ],
+   "title": "Wereng pangkal batang + padi hijau segar CU"
+  },
+  {
+   "duration": 4,
+   "id": "rk-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff: karung timbang uang botol tersegel tanpa papan"
+  },
+  {
+   "duration": 4,
+   "id": "rk-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist: Tetangga menangis padi kuning wereng"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}

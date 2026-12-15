@@ -1,0 +1,295 @@
+{
+ "duration": 102.78,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Refugia-kenikir VO selesai 16 Des 2026, still disetujui 00:57 WIB nit diterima. 18 beat VO multi 210 kata 102.78 dtk, subtitle exact, payoff tanpa board. Kamera kata pemicu slide 0,35 tiba tepat di kata. Tanpa THREE.Points dof=0. Workflow timeout 180000.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 5.335,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "wide sawah garis bunga kenikir oranye-kuning keliling petak, Darto di pematang Aku deadpan; slide CU kenikir di kata bunga",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-trigger",
+     "t": 0.35
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 5.335,
+   "t1": 10.115,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga mencangkul pematang gundulnya bangga",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-trigger",
+     "t": 5.685
+    }
+   ]
+  },
+  {
+   "id": "eskalasi",
+   "t0": 10.115,
+   "t1": 16.105,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "perbandingan pematang gundul Tetangga lalu slide pematang berbunga Darto",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "eskalasi-trigger",
+     "t": 10.465
+    }
+   ]
+  },
+  {
+   "id": "wereng",
+   "t0": 16.105,
+   "t1": 22.045,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up wereng cokelat segitiga pangkal batang dekat air, padi hijau segar",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "wereng-trigger",
+     "t": 16.455
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 22.045,
+   "t1": 26.845,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto bangga menunjuk deretan kenikir, kupu-kupu beterbangan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-trigger",
+     "t": 22.395
+    }
+   ]
+  },
+  {
+   "id": "musuh-alami",
+   "t0": 26.845,
+   "t1": 33.815,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up kenikir diorbit, laba-laba di jaring kepik merah tawon parasit kecil",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "musuh-alami-trigger",
+     "t": 27.195
+    }
+   ]
+  },
+  {
+   "id": "buru-wereng",
+   "t0": 33.815,
+   "t1": 39.225,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "kepik dan laba-laba mendekati wereng di pangkal batang, wereng menyingkir",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "buru-wereng-trigger",
+     "t": 34.165
+    }
+   ]
+  },
+  {
+   "id": "semprot-jarang",
+   "t0": 39.225,
+   "t1": 46.045,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto berjalan di pematang berbunga membawa tangki semprot tidak dipakai",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "semprot-jarang-trigger",
+     "t": 39.575
+    }
+   ]
+  },
+  {
+   "id": "pantau",
+   "t0": 46.045,
+   "t1": 53.365,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto jongkok memeriksa pangkal batang padi, menghitung wereng",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pantau-trigger",
+     "t": 46.395
+    }
+   ]
+  },
+  {
+   "id": "tabur-benih",
+   "t0": 53.365,
+   "t1": 59.045,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up tabur benih kenikir di pematang, timelapse tumbuh berbunga",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tabur-benih-trigger",
+     "t": 53.715
+    }
+   ]
+  },
+  {
+   "id": "riset-aerial",
+   "t0": 59.045,
+   "t1": 64.825,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aerial garis bunga mengelilingi petak sawah, tanpa papan angka",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "riset-aerial-trigger",
+     "t": 59.395
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 64.825,
+   "t1": 75.775,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "karung gabah penuh botol insektisida tersegel timbang gabah uang di tangan Darto, tanpa papan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-trigger",
+     "t": 65.175
+    }
+   ]
+  },
+  {
+   "id": "benih-telapak",
+   "t0": 75.775,
+   "t1": 80.705,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "segenggam benih kenikir di telapak Darto, pematang berbunga di belakang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "benih-telapak-trigger",
+     "t": 76.125
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "t0": 80.705,
+   "t1": 97.575,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga cabut bunga semprot semua, wereng berkerumun padi menguning seperti terbakar, Tetangga menangis tangan ke mata",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-trigger",
+     "t": 81.055
+    }
+   ]
+  },
+  {
+   "id": "penutup",
+   "t0": 97.575,
+   "t1": 102.78,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aerial sawah garis bunga oranye-kuning, Darto melambai dari pematang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "penutup-trigger",
+     "t": 97.925
+    }
+   ]
+  }
+ ]
+}
