@@ -1,0 +1,295 @@
+{
+ "duration": 106.95,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Gula-semut-nira VO selesai 15 Des 2026, still disetujui pengguna 20:47 WIB. 19 beat VO multi 212 kata, durasi 106.95 dtk. Kamera kata pemicu slide 0,35 close-up tiba tepat di kata. Kelapa still14, dua pohon disadap tanpa buah. TANPA papan payoff/diagram/caption besar. Tanpa THREE.Points, dof=0. Workflow PRODUCER_PLAYER_READY_TIMEOUT_MS 180000 semua job.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0.0,
+   "t1": 5.39,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "wide kebun kelapa pagi, Darto di atas pohon disadap tanpa buah, Aku deadpan; slide ke mahkota kosong buah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-trigger",
+     "t": 0.6
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 5.39,
+   "t1": 10.19,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga memetik kelapa pohon berbuah, buah turun di tali",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-trigger",
+     "t": 5.99
+    }
+   ]
+  },
+  {
+   "id": "pagi-sore",
+   "t0": 10.19,
+   "t1": 15.48,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "matahari pagi lalu sore keemasan, Darto turun membawa bumbung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pagi-sore-trigger",
+     "t": 10.79
+    }
+   ]
+  },
+  {
+   "id": "tungku",
+   "t0": 15.48,
+   "t1": 20.71,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "dapur tungku berasap api menyala sejak subuh",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tungku-trigger",
+     "t": 16.08
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 20.71,
+   "t1": 25.54,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto bangga menunjuk mayang di mahkota",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-trigger",
+     "t": 21.31
+    }
+   ]
+  },
+  {
+   "id": "mayang",
+   "t0": 25.54,
+   "t1": 32.38,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up mayang lonjong sayatan ujung, tetes nira ke bumbung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "mayang-trigger",
+     "t": 26.14
+    }
+   ]
+  },
+  {
+   "id": "bumbung",
+   "t0": 32.38,
+   "t1": 38.48,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up bumbung terikat rapat, level nira naik",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "bumbung-trigger",
+     "t": 32.98
+    }
+   ]
+  },
+  {
+   "id": "sabuk",
+   "t0": 38.48,
+   "t1": 44.09,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up sabuk pengaman melingkari batang dan pinggang, kaki menempel batang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sabuk-trigger",
+     "t": 39.08
+    }
+   ]
+  },
+  {
+   "id": "tradeoff",
+   "t0": 44.09,
+   "t1": 48.98,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "perbandingan pohon disadap tanpa buah dulu lalu pohon berbuah lebat",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tradeoff-trigger",
+     "t": 44.69
+    }
+   ]
+  },
+  {
+   "id": "manggis-kapur",
+   "t0": 48.98,
+   "t1": 54.69,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up kulit manggis ungu gelap dan kapur putih masuk bumbung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "manggis-kapur-trigger",
+     "t": 49.58
+    }
+   ]
+  },
+  {
+   "id": "tuang",
+   "t0": 54.69,
+   "t1": 61.35,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto menuang nira dari bumbung ke wajan tungku",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tuang-trigger",
+     "t": 55.29
+    }
+   ]
+  },
+  {
+   "id": "gula-semut",
+   "t0": 61.35,
+   "t1": 66.29,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up wajan mengental digerus jadi butiran gula semut cokelat kemerahan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "gula-semut-trigger",
+     "t": 61.95
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 66.29,
+   "t1": 84.96,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "dua pohon disadap dua bumbung timbangan gula uang di tangan Darto kayu bakar, tanpa papan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-trigger",
+     "t": 66.89
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "t0": 84.96,
+   "t1": 100.57,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menangis pohon tanpa buah nira asam berbusa gula lembek",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-trigger",
+     "t": 85.56
+    }
+   ]
+  },
+  {
+   "id": "penutup",
+   "t0": 100.57,
+   "t1": 106.95,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aerial kebun kelapa Darto melambai tungku berasap",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "penutup-trigger",
+     "t": 101.17
+    }
+   ]
+  }
+ ]
+}

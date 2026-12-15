@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "gs-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: Darto di pohon disadap tanpa buah, Aku deadpan"
+  },
+  {
+   "duration": 4,
+   "id": "gs-mayang",
+   "snap": [
+    2
+   ],
+   "title": "Mayang: close-up sayatan tetes nira ke bumbung"
+  },
+  {
+   "duration": 4,
+   "id": "gs-tungku",
+   "snap": [
+    2
+   ],
+   "title": "Tungku: dapur tanah liat api berlapis asap"
+  },
+  {
+   "duration": 4,
+   "id": "gs-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff: timbangan gula uang tanpa papan"
+  },
+  {
+   "duration": 4,
+   "id": "gs-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist: nira asam berbusa gula lembek"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
