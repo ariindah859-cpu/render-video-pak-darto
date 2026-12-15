@@ -1,0 +1,358 @@
+{
+ "duration": 102.11,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Rumpun-bambu VO asli 102,11 dtk, still revisi disetujui 15 Des 12:26 WIB. Kamera kata pemicu slide 0,35 tiba tepat di kata; menebang close-up titik potong sampai batang mendarat (aturan/tebang/twist). TANPA papan payoff/diagram/caption besar/papan sebulan. Batang menyatu antar ruas, tali rapat, panel10 tidak tembus batu, kelapa still14. Tanpa THREE.Points, dof=0.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0.0,
+   "t1": 6.67,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "wide rumpun tepi sungai, slide ke sepuluh batang terikat",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sepuluh-batang",
+     "t": 1.38
+    },
+    {
+     "id": "ratusan-batang",
+     "t": 5.22
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 6.67,
+   "t1": 13.11,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "Tetangga menebang santai rumpun lain",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "menebang",
+     "t": 8.12
+    }
+   ]
+  },
+  {
+   "id": "hitung",
+   "t0": 13.11,
+   "t1": 19.33,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "Tetangga menghitung menunjuk batang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetangga-menghitung",
+     "t": 13.06
+    },
+    {
+     "id": "lima-rumpun",
+     "t": 15.56
+    }
+   ]
+  },
+  {
+   "id": "tua-muda",
+   "t0": 19.33,
+   "t1": 24.26,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "close-up batang tua kusam vs muda hijau",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "batang-tua",
+     "t": 20.58
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 24.26,
+   "t1": 30.49,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "Darto bangga menepuk batang, tabungan bunga",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tabungan",
+     "t": 26.24
+    }
+   ]
+  },
+  {
+   "id": "lanskap",
+   "t0": 30.49,
+   "t1": 37.66,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "zoom out atas rumpun tepi sungai",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tepi-sungai",
+     "t": 32.16
+    }
+   ]
+  },
+  {
+   "id": "rebung",
+   "t0": 37.66,
+   "t1": 42.75,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "close-up rebung kerucut bersisik timelapse",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "batang-baru",
+     "t": 39.12
+    },
+    {
+     "id": "rebungnya",
+     "t": 41.76
+    }
+   ]
+  },
+  {
+   "id": "tebang",
+   "t0": 42.75,
+   "t1": 48.23,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "gergaji batang tua utuh sampai rebah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "siap-tebang",
+     "t": 43.32
+    }
+   ]
+  },
+  {
+   "id": "bubuk",
+   "t0": 48.23,
+   "t1": 54.02,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "kemarau, kumbang bubuk prop kecil diorbit",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "musim-kemarau",
+     "t": 48.18
+    },
+    {
+     "id": "kumbang-bubuk",
+     "t": 52.62
+    }
+   ]
+  },
+  {
+   "id": "rendam",
+   "t0": 54.02,
+   "t1": 59.21,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "batang terendam sungai beriak lalu kering teduh",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "direndam",
+     "t": 55.3
+    },
+    {
+     "id": "dikeringkan",
+     "t": 57.44
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 59.21,
+   "t1": 64.17,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "tumpukan batang Darto menghitung, tanpa papan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sepuluh-batang",
+     "t": 59.26
+    },
+    {
+     "id": "lima-puluh-batang",
+     "t": 62.38
+    }
+   ]
+  },
+  {
+   "id": "uang",
+   "t0": 64.17,
+   "t1": 70.19,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "pengepul membayar uang close-up",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pengepul",
+     "t": 65.26
+    },
+    {
+     "id": "lima-ratus-ribu",
+     "t": 67.52
+    }
+   ]
+  },
+  {
+   "id": "ajir-kandang",
+   "t0": 70.19,
+   "t1": 74.85,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "slide ajir cabai lalu kandang ayam bambu",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "ajir-cabai",
+     "t": 70.52
+    },
+    {
+     "id": "kandang-ayam",
+     "t": 72.52
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "t0": 74.85,
+   "t1": 80.92,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "Tetangga tebang semua hujan batang muda tumbang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "ditebang-semua",
+     "t": 76.38
+    },
+    {
+     "id": "musim-hujan",
+     "t": 79.7
+    }
+   ]
+  },
+  {
+   "id": "penutup",
+   "t0": 80.92,
+   "t1": 102.11,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind",
+    "water"
+   ],
+   "title": "",
+   "visual": "lubang bubuk tunggul, rebung kurus, menangis, aerial penutup",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "berlubang",
+     "t": 83.0
+    },
+    {
+     "id": "rebung-kecil",
+     "t": 87.8
+    },
+    {
+     "id": "bambuku-habis",
+     "t": 92.74
+    },
+    {
+     "id": "bunganya",
+     "t": 99.42
+    }
+   ]
+  }
+ ]
+}
