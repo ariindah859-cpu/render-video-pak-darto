@@ -76,7 +76,15 @@ const rbBambooTex = (key: string, c0: string, c1: string, c2: string) =>
       const x = r() * 128; g.beginPath(); g.moveTo(x, 0); g.lineTo(x + (r() - 0.5) * 8, 256); g.stroke();
     }
   });
-const rbLeafletGeo = (len: number, wid: number, droop: number) => {
+// Cache geometri daun: ribuan daun bambu/kelapa memakai ulang geometri
+// yang sama (panjang dikuantisasi 0,02) agar inisialisasi dunia tidak
+// melewati batas siap hyperframes di runner (window.__hf 45 dtk).
+const rbLeafletCache = new Map<string, THREE.BufferGeometry>();
+const rbLeafletGeo = (len0: number, wid: number, droop: number) => {
+  const len = Math.round(len0 / 0.02) * 0.02;
+  const key = len.toFixed(2) + "|" + wid + "|" + droop;
+  const hit = rbLeafletCache.get(key);
+  if (hit) return hit;
   const N = 12, top: [number, number][] = [], bot: [number, number][] = [];
   for (let k = 0; k <= N; k++) {
     const u = k / N;
@@ -95,6 +103,7 @@ const rbLeafletGeo = (len: number, wid: number, droop: number) => {
   const pos = geo.attributes.position, uv = geo.attributes.uv;
   for (let i = 0; i < pos.count; i++)
     uv.setXY(i, Math.min(1, Math.max(0, pos.getX(i) / len)), 0.5 + pos.getY(i) / Math.max(0.001, wid * 2.2));
+  rbLeafletCache.set(key, geo);
   return geo;
 };
 const rbLeafletMat4 = (base: [number, number, number], dirYaw: number, pitch: number, roll: number) =>
