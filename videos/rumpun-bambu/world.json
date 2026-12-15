@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "rb-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: rumpun bambu tepi sungai, sepuluh batang terikat"
+  },
+  {
+   "duration": 4,
+   "id": "rb-reveal",
+   "snap": [
+    2
+   ],
+   "title": "Reveal: Darto menepuk batang tua, tabungan bunganya"
+  },
+  {
+   "duration": 4,
+   "id": "rb-rendam",
+   "snap": [
+    2
+   ],
+   "title": "Rendam: batang terikat di sungai beriak"
+  },
+  {
+   "duration": 4,
+   "id": "rb-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff: uang pengepul, tanpa papan angka"
+  },
+  {
+   "duration": 4,
+   "id": "rb-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist: batang berlubang bubuk, tunggul, rebung kurus"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
