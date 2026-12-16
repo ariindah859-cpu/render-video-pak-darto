@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "tk-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook jagung tinggi kacang sela"
+  },
+  {
+   "duration": 4,
+   "id": "tk-bintil",
+   "snap": [
+    2
+   ],
+   "title": "X-ray bintil akar kacang"
+  },
+  {
+   "duration": 4,
+   "id": "tk-polong",
+   "snap": [
+    2
+   ],
+   "title": "X-ray ginofor polong bawah tanah"
+  },
+  {
+   "duration": 4,
+   "id": "tk-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff timbangan polong keranjang uang"
+  },
+  {
+   "duration": 4,
+   "id": "tk-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist kacang rapat kurus etiolasi"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}

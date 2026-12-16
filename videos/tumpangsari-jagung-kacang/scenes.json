@@ -1,0 +1,295 @@
+{
+ "duration": 99.323,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Tumpangsari VO nyata 99,323 dtk 210 kata exact; TK_T/scene dari awal beat, kamera slide 0,35 tiba kata pemicu (selanya 4,41; sendirian 7,89; pupukmu 15,06; tongkolnya 19,50; bawah 27,39; menutup 32,06; hujan 36,05; bintil 41,39; menembus 50,67; dijemur 54,99; sembilan 60,73; bersihnya enam ratus delapan puluh ribu 68,94 payoff tanpa papan; empat 73,25; rapat 80,44; aerial penutup membayar 97,90). WARNA ALAMI TIDAK NEON still disetujui 20:53. words.json format objek w/t0/t1, subtitle.ass lokal antisipasi overlay kosong. Tanpa THREE.Points dof=0.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 6.4,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "ladang lereng kering: barisan jagung tinggi tongkol besar, kacang tanah rendah berbunga kuning di sela, Aku deadpan Darto menunjuk; slide barisan sela",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-trigger",
+     "t": 4.409
+    }
+   ]
+  },
+  {
+   "id": "jagung-sendiri",
+   "t0": 6.4,
+   "t1": 11.89,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aturan kampung: jagung monokultur tanah kosong retak kering gulma, Tetangga menjelaskan; slide tanah gundul",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "jagung-sendiri-trigger",
+     "t": 7.889
+    }
+   ]
+  },
+  {
+   "id": "berebut-pupuk",
+   "t0": 11.89,
+   "t1": 16.73,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menuduh kacang makan pupuk, karung pupuk di sela jagung-kacang; slide karung pupuk",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "berebut-pupuk-trigger",
+     "t": 15.06
+    }
+   ]
+  },
+  {
+   "id": "tetap-tinggi",
+   "t0": 16.73,
+   "t1": 24.391,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "jagung tetap tinggi tongkol besar close-up, tanah tertutup daun kacang tidak gundul; slide tongkol",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetap-tinggi-trigger",
+     "t": 19.498
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 24.391,
+   "t1": 28.811,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto di antara jagung tinggi dan kacang rendah menunjuk atas lalu bawah; slide Darto",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-trigger",
+     "t": 27.391
+    }
+   ]
+  },
+  {
+   "id": "dua-lantai-cahaya",
+   "t0": 28.811,
+   "t1": 34.531,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "dua lantai cahaya: tajuk jagung menangkap matahari di atas, hamparan kacang menutup tanah di bawah, berkas matahari lembut; slide kacang bawah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dua-lantai-cahaya-trigger",
+     "t": 32.059
+    }
+   ]
+  },
+  {
+   "id": "tanah-tertutup",
+   "t0": 34.531,
+   "t1": 40.061,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "hujan turun di atas hamparan kacang, tanah lembap gelap, gulma kecil tertahan di tepi; slide hamparan daun",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tanah-tertutup-trigger",
+     "t": 36.048
+    }
+   ]
+  },
+  {
+   "id": "bintil-akar",
+   "t0": 40.061,
+   "t1": 47.091,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "X-ray bawah tanah: akar kacang bercabang bintil-bintil kecil merah muda kecokelatan terbaca satu-satu; slide CU bintil",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "bintil-akar-trigger",
+     "t": 41.392
+    }
+   ]
+  },
+  {
+   "id": "polong-bawah-tanah",
+   "t0": 47.091,
+   "t1": 53.461,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "bunga kuning kecil, ginofor tangkai bunga menembus tanah X-ray, polong berpinggang terbentuk di bawah tanah; slide CU polong bawah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "polong-bawah-tanah-trigger",
+     "t": 50.672
+    }
+   ]
+  },
+  {
+   "id": "jemur-kering",
+   "t0": 53.461,
+   "t1": 58.941,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "polong dijemur kering di tampah bawah matahari, ember polong basah berjamur dipisah di samping; slide tampah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "jemur-kering-trigger",
+     "t": 54.987
+    }
+   ]
+  },
+  {
+   "id": "panen-sela",
+   "t0": 58.941,
+   "t1": 66.421,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "panen kacang dari sela jagung: tanaman tercabut berpolong, karung polong, jagung tetap berdiri; slide karung panen",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "panen-sela-trigger",
+     "t": 60.727
+    }
+   ]
+  },
+  {
+   "id": "payoff-uang",
+   "t0": 66.421,
+   "t1": 71.331,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "timbangan polong kering + keranjang uang tanpa papan, payoff lewat narasi; slide keranjang uang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-uang-trigger",
+     "t": 68.937
+    }
+   ]
+  },
+  {
+   "id": "benih-tenaga",
+   "t0": 71.331,
+   "t1": 77.232,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "jujur: karung benih + cangkul tenaga tambahan, jagung tumpangsari sedikit lebih kecil dari jagung sendirian; slide karung benih",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "benih-tenaga-trigger",
+     "t": 73.25
+    }
+   ]
+  },
+  {
+   "id": "twist-rapat",
+   "t0": 77.232,
+   "t1": 83.742,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "twist: kacang Tetangga terlalu rapat tepat di bawah jagung paling rimbun, kurus memanjang pucat etiolasi; slide kacang kurus",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-rapat-trigger",
+     "t": 80.436
+    }
+   ]
+  },
+  {
+   "id": "menangis-penutup",
+   "t0": 83.742,
+   "t1": 99.323,
+   "type": "closing",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menangis polong sedikit di keranjang kecil, Darto melambai Aku senyum di ladang subur; slide akhir aerial penutup",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "menangis-penutup-trigger",
+     "t": 91.529
+    }
+   ]
+  }
+ ]
+}
