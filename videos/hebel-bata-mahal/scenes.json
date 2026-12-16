@@ -1,0 +1,295 @@
+{
+ "duration": 98.93,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Hebel VO nyata 98,93 dtk 214 kata exact; HB_T/scene dari awal beat, kamera slide 0,35 tiba kata pemicu (mahal 2,01; merah 7,26; dipaku 12,80; cepat 19,33; batanya 23,14; delapan 29,25; mentega 37,13; rata 41,16; plesternya 50,76; kedap 57,02; hemat tiga juta 60,44-60,76 payoff tanpa papan; sejuta 65,12; ongkir 71,44; adukan 79,35; retak 82,52; aerial penutup paling murah 97,99). WARNA ALAMI TIDAK NEON bata merah bata baru disetujui 20:27. words.json format objek w/t0/t1, subtitle.ass lokal antisipasi overlay kosong. Tanpa THREE.Points dof=0.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 5.5,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "lahan bangun: tumpukan hebel putih besar vs bata merah kecil, nota material CU di meja, Aku deadpan Darto menunjuk; slide CU nota di kata mahal",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-trigger",
+     "t": 2.01
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 5.5,
+   "t1": 11.16,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "dinding bata merah rumah lama berbalok kayu, Tetangga menjelaskan aturan kampung, Darto mendengar; slide dinding bata merah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-trigger",
+     "t": 7.26
+    }
+   ]
+  },
+  {
+   "id": "gabus-paku",
+   "t0": 11.16,
+   "t1": 15.89,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga memaku dinding hebel, lubang jebol retak rambut serpih jatuh paku bengkok di tanah; slide CU hebel paku",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "gabus-paku-trigger",
+     "t": 12.8
+    }
+   ]
+  },
+  {
+   "id": "dinding-naik",
+   "t0": 15.89,
+   "t1": 21.94,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "dinding hebel naik cepat perancah bambu bertumpu tanah molen kecil, Darto+Aku dua tukang; slide dinding",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dinding-naik-trigger",
+     "t": 19.33
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 21.94,
+   "t1": 26.7,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto pegang hebel besar satu tangan bangga, Aku deadpan; slide Darto+hebel",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-trigger",
+     "t": 23.14
+    }
+   ]
+  },
+  {
+   "id": "banding-ringan",
+   "t0": 26.7,
+   "t1": 33.16,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "CU satu hebel besar vs delapan bata merah kisi 4x2 bidang sama di platform, ringan; slide CU perbandingan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "banding-ringan-trigger",
+     "t": 29.25
+    }
+   ]
+  },
+  {
+   "id": "nat-tipis",
+   "t0": 33.16,
+   "t1": 40.13,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "CU nat perekat tipis dioles trowel bergerigi seperti mentega di atas baris hebel, ember mortar; slide CU trowel",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "nat-tipis-trigger",
+     "t": 37.13
+    }
+   ]
+  },
+  {
+   "id": "rata-tipis",
+   "t0": 40.13,
+   "t1": 45.68,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "bagus dulu: dinding hebel rata plester tipis tepi lapisan terbaca jidar; slide dinding rata",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "rata-tipis-trigger",
+     "t": 41.16
+    }
+   ]
+  },
+  {
+   "id": "merah-semen",
+   "t0": 45.68,
+   "t1": 51.93,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "baru jelek: bata merah tumpukan besar semen pasir plester tebal menonjol; slide plester tebal",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "merah-semen-trigger",
+     "t": 50.76
+    }
+   ]
+  },
+  {
+   "id": "kedap-air",
+   "t0": 51.93,
+   "t1": 58.33,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "kamar mandi keramik shower, kaki dinding lapisan kedap gelap diroller Darto; slide kaki dinding",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "kedap-air-trigger",
+     "t": 57.02
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 58.33,
+   "t1": 63.25,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aerial rumah dinding siap cat lalu slide keranjang uang depan rumah tanpa papan; payoff lewat narasi",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-trigger",
+     "t": 60.44
+    }
+   ]
+  },
+  {
+   "id": "nota-mahal",
+   "t0": 63.25,
+   "t1": 68.88,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "nota material toko CU lebih mahal vs sedikit semen keranjang uang hemat upah, Aku deadpan; slide nota",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "nota-mahal-trigger",
+     "t": 65.12
+    }
+   ]
+  },
+  {
+   "id": "ongkir",
+   "t0": 68.88,
+   "t1": 76.28,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "gerobak dorong bermuatan hebel di jalan papan arah kosong, harga beda daerah ongkir jujur; slide gerobak",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "ongkir-trigger",
+     "t": 71.44
+    }
+   ]
+  },
+  {
+   "id": "twist-tebal",
+   "t0": 76.28,
+   "t1": 82.06,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga hebel adukan tebal meluber nat plester tebal gumpalan karung semen banyak; slide nat meluber",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-tebal-trigger",
+     "t": 79.35
+    }
+   ]
+  },
+  {
+   "id": "menangis-penutup",
+   "t0": 82.06,
+   "t1": 98.93,
+   "type": "closing",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "nat retak rambut dinding miring Tetangga menangis tangan ke mata, Darto melambai Aku senyum; slide akhir aerial penutup",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "menangis-penutup-trigger",
+     "t": 82.52
+    }
+   ]
+  }
+ ]
+}
