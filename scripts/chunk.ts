@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Render one chunk of the kelor-pagar video on GitHub Actions.
+// Render one chunk of the buah-naga-lampu video on GitHub Actions.
 //   node scripts/chunk.ts --chunk <i> --chunks <n> --total-frames <f> --out <file.mp4>
 //   node scripts/chunk.ts --start <frame> --frames <n> --out <file.mp4>   (test segment)
 // Builds the HyperFrames project (720p patch like core/render-720.ts), injects the flowing
@@ -24,7 +24,7 @@ const out = path.resolve(opt('--out', 'chunk.mp4')!);
 const offset = startFrame / FPS, dur = frames / FPS;
 console.log(`chunk: frames ${startFrame}..${startFrame + frames - 1} (${frames} frames, t=${offset.toFixed(3)}..${(offset + dur).toFixed(3)}s) -> ${out}`);
 
-const { v, E, A } = await load('videos/kelor-pagar');
+const { v, E, A } = await load('videos/buah-naga-lampu');
 const PROJ = path.join(ROOT, 'styles', E.style, 'project');
 A.build(v);
 
