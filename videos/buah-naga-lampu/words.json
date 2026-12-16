@@ -1,0 +1,1042 @@
+{
+ "duration": 97.37,
+ "language": "id",
+ "text": "Kenapa Pak Darto menyalakan lampu di kebun buah naganya semalaman, padahal tidak ada orang bekerja? Biasanya lampu kebun hanya dinyalakan sebentar untuk menjaga atau memanen buah yang sudah matang. Lampuku mati jam sembilan. Kebunnya terang sampai pagi, listriknya pasti mahal sekali. Anehnya beberapa minggu kemudian bunga putih besar bermekaran, padahal bukan musim buah naga. Lampu ini bukan untukku. Ini untuk menipu jam biologis tanamannya. Buah naga tanaman hari panjang. Ia berbunga bila cahaya hariannya cukup lama. Di luar musim, malam ditambah lampu kuning supaya tanaman merasa hari belum selesai. Satu lampu untuk empat tiang, dinyalakan malam hari selama beberapa minggu berturut turut. Bunganya mekar malam hari, lalu berubah jadi buah merah bersisik hijau. Tapi tanaman harus dewasa dan sehat. Lampu tidak bisa memaksa sulur muda berbuah. Dua puluh tiang memberi dua puluh kilo buah, saat kebun lain sedang kosong. Dua puluh ribu sekilo, totalnya empat ratus ribu rupiah sekali panen luar musim. Listriknya sekitar tiga puluh dua ribu. Modal tiang dan bibitnya tetap nyata. Tetangga meniru terbalik: lampunya menyala sepanjang tahun, tanamannya tidak pernah beristirahat. Sulurnya menguning, bunganya sedikit, buahnya kecil, tagihan listriknya tetap datang tiap bulan. Lampuku paling terang, tapi buahku paling sedikit! Pak Darto menyalakan lampu semalaman, supaya buah naganya panen saat harga sedang tinggi.",
+ "words": [
+  {
+   "word": "Kenapa",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "Pak",
+   "start": 0.26,
+   "end": 0.48
+  },
+  {
+   "word": "Darto",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "word": "menyalakan",
+   "start": 0.72,
+   "end": 1.24
+  },
+  {
+   "word": "lampu",
+   "start": 1.24,
+   "end": 1.74
+  },
+  {
+   "word": "di",
+   "start": 1.74,
+   "end": 1.86
+  },
+  {
+   "word": "kebun",
+   "start": 1.86,
+   "end": 2.14
+  },
+  {
+   "word": "buah",
+   "start": 2.14,
+   "end": 2.36
+  },
+  {
+   "word": "naganya",
+   "start": 2.36,
+   "end": 2.74
+  },
+  {
+   "word": "semalaman",
+   "start": 2.74,
+   "end": 3.46
+  },
+  {
+   "word": "padahal",
+   "start": 3.72,
+   "end": 4.08
+  },
+  {
+   "word": "tidak",
+   "start": 4.08,
+   "end": 4.22
+  },
+  {
+   "word": "ada",
+   "start": 4.22,
+   "end": 4.44
+  },
+  {
+   "word": "orang",
+   "start": 4.44,
+   "end": 4.58
+  },
+  {
+   "word": "bekerja",
+   "start": 4.58,
+   "end": 5.04
+  },
+  {
+   "word": "Biasanya",
+   "start": 5.61,
+   "end": 5.99
+  },
+  {
+   "word": "lampu",
+   "start": 5.99,
+   "end": 6.29
+  },
+  {
+   "word": "kebun",
+   "start": 6.29,
+   "end": 6.59
+  },
+  {
+   "word": "hanya",
+   "start": 6.59,
+   "end": 6.79
+  },
+  {
+   "word": "dinyalakan",
+   "start": 6.79,
+   "end": 7.27
+  },
+  {
+   "word": "sebentar",
+   "start": 7.27,
+   "end": 7.81
+  },
+  {
+   "word": "untuk",
+   "start": 7.81,
+   "end": 8.29
+  },
+  {
+   "word": "menjaga",
+   "start": 8.29,
+   "end": 8.99
+  },
+  {
+   "word": "atau",
+   "start": 8.99,
+   "end": 9.61
+  },
+  {
+   "word": "memanen",
+   "start": 9.61,
+   "end": 10.25
+  },
+  {
+   "word": "buah",
+   "start": 10.25,
+   "end": 10.65
+  },
+  {
+   "word": "yang",
+   "start": 10.65,
+   "end": 10.79
+  },
+  {
+   "word": "sudah",
+   "start": 10.79,
+   "end": 10.99
+  },
+  {
+   "word": "matang",
+   "start": 10.99,
+   "end": 11.43
+  },
+  {
+   "word": "Lampuku",
+   "start": 11.91,
+   "end": 12.39
+  },
+  {
+   "word": "mati",
+   "start": 12.39,
+   "end": 12.77
+  },
+  {
+   "word": "jam",
+   "start": 12.77,
+   "end": 12.91
+  },
+  {
+   "word": "sembilan",
+   "start": 12.91,
+   "end": 13.31
+  },
+  {
+   "word": "Kebunnya",
+   "start": 13.83,
+   "end": 14.35
+  },
+  {
+   "word": "terang",
+   "start": 14.35,
+   "end": 14.61
+  },
+  {
+   "word": "sampai",
+   "start": 14.61,
+   "end": 14.81
+  },
+  {
+   "word": "pagi",
+   "start": 14.81,
+   "end": 15.39
+  },
+  {
+   "word": "listriknya",
+   "start": 15.77,
+   "end": 16.23
+  },
+  {
+   "word": "pasti",
+   "start": 16.23,
+   "end": 16.43
+  },
+  {
+   "word": "mahal",
+   "start": 16.43,
+   "end": 16.73
+  },
+  {
+   "word": "sekali",
+   "start": 16.73,
+   "end": 16.87
+  },
+  {
+   "word": "Anehnya",
+   "start": 17.71,
+   "end": 18.33
+  },
+  {
+   "word": "beberapa",
+   "start": 18.67,
+   "end": 19.03
+  },
+  {
+   "word": "minggu",
+   "start": 19.03,
+   "end": 19.29
+  },
+  {
+   "word": "kemudian",
+   "start": 19.29,
+   "end": 19.89
+  },
+  {
+   "word": "bunga",
+   "start": 19.89,
+   "end": 20.27
+  },
+  {
+   "word": "putih",
+   "start": 20.27,
+   "end": 20.51
+  },
+  {
+   "word": "besar",
+   "start": 20.51,
+   "end": 20.75
+  },
+  {
+   "word": "bermekaran",
+   "start": 20.75,
+   "end": 21.41
+  },
+  {
+   "word": "padahal",
+   "start": 21.73,
+   "end": 22.15
+  },
+  {
+   "word": "bukan",
+   "start": 22.15,
+   "end": 22.29
+  },
+  {
+   "word": "musim",
+   "start": 22.29,
+   "end": 22.57
+  },
+  {
+   "word": "buah",
+   "start": 22.57,
+   "end": 22.79
+  },
+  {
+   "word": "naga",
+   "start": 22.79,
+   "end": 23.07
+  },
+  {
+   "word": "Lampu",
+   "start": 23.64,
+   "end": 24.24
+  },
+  {
+   "word": "ini",
+   "start": 24.24,
+   "end": 24.42
+  },
+  {
+   "word": "bukan",
+   "start": 24.42,
+   "end": 24.66
+  },
+  {
+   "word": "untukku",
+   "start": 24.66,
+   "end": 25.18
+  },
+  {
+   "word": "Ini",
+   "start": 25.56,
+   "end": 26.02
+  },
+  {
+   "word": "untuk",
+   "start": 26.02,
+   "end": 26.3
+  },
+  {
+   "word": "menipu",
+   "start": 26.3,
+   "end": 26.78
+  },
+  {
+   "word": "jam",
+   "start": 26.78,
+   "end": 26.96
+  },
+  {
+   "word": "biologis",
+   "start": 26.96,
+   "end": 27.5
+  },
+  {
+   "word": "tanamannya",
+   "start": 27.5,
+   "end": 28.0
+  },
+  {
+   "word": "Buah",
+   "start": 28.78,
+   "end": 29.12
+  },
+  {
+   "word": "naga",
+   "start": 29.12,
+   "end": 29.52
+  },
+  {
+   "word": "tanaman",
+   "start": 29.52,
+   "end": 30.12
+  },
+  {
+   "word": "hari",
+   "start": 30.12,
+   "end": 30.4
+  },
+  {
+   "word": "panjang",
+   "start": 30.4,
+   "end": 30.98
+  },
+  {
+   "word": "Ia",
+   "start": 31.3,
+   "end": 31.64
+  },
+  {
+   "word": "berbunga",
+   "start": 31.64,
+   "end": 32.14
+  },
+  {
+   "word": "bila",
+   "start": 32.14,
+   "end": 32.5
+  },
+  {
+   "word": "cahaya",
+   "start": 32.5,
+   "end": 32.92
+  },
+  {
+   "word": "hariannya",
+   "start": 32.92,
+   "end": 33.46
+  },
+  {
+   "word": "cukup",
+   "start": 33.46,
+   "end": 33.76
+  },
+  {
+   "word": "lama",
+   "start": 33.76,
+   "end": 33.92
+  },
+  {
+   "word": "Di",
+   "start": 34.55,
+   "end": 34.73
+  },
+  {
+   "word": "luar",
+   "start": 34.73,
+   "end": 35.01
+  },
+  {
+   "word": "musim",
+   "start": 35.01,
+   "end": 35.51
+  },
+  {
+   "word": "malam",
+   "start": 35.73,
+   "end": 36.31
+  },
+  {
+   "word": "ditambah",
+   "start": 36.31,
+   "end": 36.93
+  },
+  {
+   "word": "lampu",
+   "start": 36.93,
+   "end": 37.23
+  },
+  {
+   "word": "kuning",
+   "start": 37.23,
+   "end": 37.65
+  },
+  {
+   "word": "supaya",
+   "start": 37.65,
+   "end": 38.19
+  },
+  {
+   "word": "tanaman",
+   "start": 38.19,
+   "end": 38.57
+  },
+  {
+   "word": "merasa",
+   "start": 38.57,
+   "end": 38.93
+  },
+  {
+   "word": "hari",
+   "start": 38.93,
+   "end": 39.31
+  },
+  {
+   "word": "belum",
+   "start": 39.31,
+   "end": 39.53
+  },
+  {
+   "word": "selesai",
+   "start": 39.53,
+   "end": 40.07
+  },
+  {
+   "word": "Satu",
+   "start": 40.54,
+   "end": 41.1
+  },
+  {
+   "word": "lampu",
+   "start": 41.1,
+   "end": 41.68
+  },
+  {
+   "word": "untuk",
+   "start": 41.68,
+   "end": 41.9
+  },
+  {
+   "word": "empat",
+   "start": 41.9,
+   "end": 42.36
+  },
+  {
+   "word": "tiang",
+   "start": 42.36,
+   "end": 42.68
+  },
+  {
+   "word": "dinyalakan",
+   "start": 42.68,
+   "end": 43.54
+  },
+  {
+   "word": "malam",
+   "start": 43.54,
+   "end": 43.84
+  },
+  {
+   "word": "hari",
+   "start": 43.84,
+   "end": 44.08
+  },
+  {
+   "word": "selama",
+   "start": 44.08,
+   "end": 44.5
+  },
+  {
+   "word": "beberapa",
+   "start": 44.5,
+   "end": 44.96
+  },
+  {
+   "word": "minggu",
+   "start": 44.96,
+   "end": 45.36
+  },
+  {
+   "word": "berturut",
+   "start": 45.36,
+   "end": 45.8
+  },
+  {
+   "word": "turut",
+   "start": 45.8,
+   "end": 46.02
+  },
+  {
+   "word": "Bunganya",
+   "start": 46.5,
+   "end": 46.94
+  },
+  {
+   "word": "mekar",
+   "start": 46.94,
+   "end": 47.34
+  },
+  {
+   "word": "malam",
+   "start": 47.34,
+   "end": 47.66
+  },
+  {
+   "word": "hari",
+   "start": 47.66,
+   "end": 47.98
+  },
+  {
+   "word": "lalu",
+   "start": 48.4,
+   "end": 48.76
+  },
+  {
+   "word": "berubah",
+   "start": 48.76,
+   "end": 49.14
+  },
+  {
+   "word": "jadi",
+   "start": 49.14,
+   "end": 49.34
+  },
+  {
+   "word": "buah",
+   "start": 49.34,
+   "end": 49.66
+  },
+  {
+   "word": "merah",
+   "start": 49.66,
+   "end": 50.0
+  },
+  {
+   "word": "bersisik",
+   "start": 50.0,
+   "end": 50.46
+  },
+  {
+   "word": "hijau",
+   "start": 50.46,
+   "end": 50.86
+  },
+  {
+   "word": "Tapi",
+   "start": 51.39,
+   "end": 51.69
+  },
+  {
+   "word": "tanaman",
+   "start": 51.69,
+   "end": 52.13
+  },
+  {
+   "word": "harus",
+   "start": 52.13,
+   "end": 52.37
+  },
+  {
+   "word": "dewasa",
+   "start": 52.37,
+   "end": 53.07
+  },
+  {
+   "word": "dan",
+   "start": 53.07,
+   "end": 53.23
+  },
+  {
+   "word": "sehat",
+   "start": 53.23,
+   "end": 53.81
+  },
+  {
+   "word": "Lampu",
+   "start": 54.25,
+   "end": 54.79
+  },
+  {
+   "word": "tidak",
+   "start": 54.79,
+   "end": 54.99
+  },
+  {
+   "word": "bisa",
+   "start": 54.99,
+   "end": 55.29
+  },
+  {
+   "word": "memaksa",
+   "start": 55.29,
+   "end": 55.87
+  },
+  {
+   "word": "sulur",
+   "start": 55.87,
+   "end": 56.33
+  },
+  {
+   "word": "muda",
+   "start": 56.33,
+   "end": 56.69
+  },
+  {
+   "word": "berbuah",
+   "start": 56.69,
+   "end": 57.17
+  },
+  {
+   "word": "Dua",
+   "start": 57.65,
+   "end": 57.92
+  },
+  {
+   "word": "puluh",
+   "start": 57.92,
+   "end": 58.32
+  },
+  {
+   "word": "tiang",
+   "start": 58.32,
+   "end": 58.73
+  },
+  {
+   "word": "memberi",
+   "start": 58.73,
+   "end": 59.27
+  },
+  {
+   "word": "dua",
+   "start": 59.27,
+   "end": 59.54
+  },
+  {
+   "word": "puluh",
+   "start": 59.54,
+   "end": 59.94
+  },
+  {
+   "word": "kilo",
+   "start": 59.94,
+   "end": 60.28
+  },
+  {
+   "word": "buah",
+   "start": 60.28,
+   "end": 60.68
+  },
+  {
+   "word": "saat",
+   "start": 60.68,
+   "end": 61.02
+  },
+  {
+   "word": "kebun",
+   "start": 61.02,
+   "end": 61.42
+  },
+  {
+   "word": "lain",
+   "start": 61.42,
+   "end": 61.76
+  },
+  {
+   "word": "sedang",
+   "start": 61.76,
+   "end": 62.23
+  },
+  {
+   "word": "kosong",
+   "start": 62.23,
+   "end": 62.77
+  },
+  {
+   "word": "Dua",
+   "start": 63.36,
+   "end": 63.62
+  },
+  {
+   "word": "puluh",
+   "start": 63.62,
+   "end": 64.01
+  },
+  {
+   "word": "ribu",
+   "start": 64.01,
+   "end": 64.33
+  },
+  {
+   "word": "sekilo",
+   "start": 64.33,
+   "end": 64.85
+  },
+  {
+   "word": "totalnya",
+   "start": 64.85,
+   "end": 65.44
+  },
+  {
+   "word": "empat",
+   "start": 65.44,
+   "end": 65.83
+  },
+  {
+   "word": "ratus",
+   "start": 65.83,
+   "end": 66.22
+  },
+  {
+   "word": "ribu",
+   "start": 66.22,
+   "end": 66.54
+  },
+  {
+   "word": "rupiah",
+   "start": 66.54,
+   "end": 67.0
+  },
+  {
+   "word": "sekali",
+   "start": 67.0,
+   "end": 67.45
+  },
+  {
+   "word": "panen",
+   "start": 67.45,
+   "end": 67.84
+  },
+  {
+   "word": "luar",
+   "start": 67.84,
+   "end": 68.17
+  },
+  {
+   "word": "musim",
+   "start": 68.17,
+   "end": 68.62
+  },
+  {
+   "word": "Listriknya",
+   "start": 69.1,
+   "end": 69.77
+  },
+  {
+   "word": "sekitar",
+   "start": 69.77,
+   "end": 70.26
+  },
+  {
+   "word": "tiga",
+   "start": 70.26,
+   "end": 70.57
+  },
+  {
+   "word": "puluh",
+   "start": 70.57,
+   "end": 70.94
+  },
+  {
+   "word": "dua",
+   "start": 70.94,
+   "end": 71.18
+  },
+  {
+   "word": "ribu",
+   "start": 71.18,
+   "end": 71.55
+  },
+  {
+   "word": "Modal",
+   "start": 71.55,
+   "end": 71.92
+  },
+  {
+   "word": "tiang",
+   "start": 71.92,
+   "end": 72.29
+  },
+  {
+   "word": "dan",
+   "start": 72.29,
+   "end": 72.53
+  },
+  {
+   "word": "bibitnya",
+   "start": 72.53,
+   "end": 73.08
+  },
+  {
+   "word": "tetap",
+   "start": 73.08,
+   "end": 73.45
+  },
+  {
+   "word": "nyata",
+   "start": 73.45,
+   "end": 73.88
+  },
+  {
+   "word": "Tetangga",
+   "start": 74.46,
+   "end": 74.88
+  },
+  {
+   "word": "meniru",
+   "start": 74.88,
+   "end": 75.24
+  },
+  {
+   "word": "terbalik",
+   "start": 75.24,
+   "end": 75.68
+  },
+  {
+   "word": "lampunya",
+   "start": 75.94,
+   "end": 76.38
+  },
+  {
+   "word": "menyala",
+   "start": 76.38,
+   "end": 76.76
+  },
+  {
+   "word": "sepanjang",
+   "start": 76.76,
+   "end": 77.28
+  },
+  {
+   "word": "tahun",
+   "start": 77.28,
+   "end": 77.56
+  },
+  {
+   "word": "tanamannya",
+   "start": 77.92,
+   "end": 78.5
+  },
+  {
+   "word": "tidak",
+   "start": 78.5,
+   "end": 78.86
+  },
+  {
+   "word": "pernah",
+   "start": 78.86,
+   "end": 79.18
+  },
+  {
+   "word": "beristirahat",
+   "start": 79.18,
+   "end": 79.94
+  },
+  {
+   "word": "Sulurnya",
+   "start": 80.49,
+   "end": 81.11
+  },
+  {
+   "word": "menguning",
+   "start": 81.11,
+   "end": 81.75
+  },
+  {
+   "word": "bunganya",
+   "start": 82.17,
+   "end": 82.67
+  },
+  {
+   "word": "sedikit",
+   "start": 82.67,
+   "end": 83.23
+  },
+  {
+   "word": "buahnya",
+   "start": 83.73,
+   "end": 84.09
+  },
+  {
+   "word": "kecil",
+   "start": 84.09,
+   "end": 84.63
+  },
+  {
+   "word": "tagihan",
+   "start": 85.27,
+   "end": 85.67
+  },
+  {
+   "word": "listriknya",
+   "start": 85.67,
+   "end": 86.15
+  },
+  {
+   "word": "tetap",
+   "start": 86.15,
+   "end": 86.45
+  },
+  {
+   "word": "datang",
+   "start": 86.45,
+   "end": 86.81
+  },
+  {
+   "word": "tiap",
+   "start": 86.81,
+   "end": 87.05
+  },
+  {
+   "word": "bulan",
+   "start": 87.05,
+   "end": 87.35
+  },
+  {
+   "word": "Lampuku",
+   "start": 87.87,
+   "end": 88.42
+  },
+  {
+   "word": "paling",
+   "start": 88.42,
+   "end": 88.91
+  },
+  {
+   "word": "terang",
+   "start": 88.91,
+   "end": 89.46
+  },
+  {
+   "word": "tapi",
+   "start": 89.46,
+   "end": 89.8
+  },
+  {
+   "word": "buahku",
+   "start": 89.8,
+   "end": 90.29
+  },
+  {
+   "word": "paling",
+   "start": 90.29,
+   "end": 90.77
+  },
+  {
+   "word": "sedikit",
+   "start": 90.77,
+   "end": 91.39
+  },
+  {
+   "word": "Pak",
+   "start": 91.94,
+   "end": 92.04
+  },
+  {
+   "word": "Darto",
+   "start": 92.04,
+   "end": 92.46
+  },
+  {
+   "word": "menyalakan",
+   "start": 92.46,
+   "end": 93.04
+  },
+  {
+   "word": "lampu",
+   "start": 93.04,
+   "end": 93.48
+  },
+  {
+   "word": "semalaman",
+   "start": 93.48,
+   "end": 94.2
+  },
+  {
+   "word": "supaya",
+   "start": 94.2,
+   "end": 94.82
+  },
+  {
+   "word": "buah",
+   "start": 94.82,
+   "end": 95.1
+  },
+  {
+   "word": "naganya",
+   "start": 95.1,
+   "end": 95.5
+  },
+  {
+   "word": "panen",
+   "start": 95.5,
+   "end": 95.96
+  },
+  {
+   "word": "saat",
+   "start": 95.96,
+   "end": 96.28
+  },
+  {
+   "word": "harga",
+   "start": 96.28,
+   "end": 96.66
+  },
+  {
+   "word": "sedang",
+   "start": 96.66,
+   "end": 96.94
+  },
+  {
+   "word": "tinggi",
+   "start": 96.94,
+   "end": 97.28
+  }
+ ]
+}

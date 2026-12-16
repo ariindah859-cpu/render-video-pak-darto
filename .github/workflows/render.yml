@@ -1,4 +1,4 @@
-name: render-kelor-pagar
+name: render-buah-naga-lampu
 on:
   push:
     branches: [main]
@@ -6,10 +6,10 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: render-kelor-pagar
+  group: render-buah-naga-lampu
   cancel-in-progress: false
 env:
-  TOTAL_FRAMES: "2994"
+  TOTAL_FRAMES: "2922"
   CHUNKS: "12"
 jobs:
   # No job-level `if: env...` here: the env context is not available in
@@ -42,11 +42,11 @@ jobs:
           name: test-segment
           path: out/
           retention-days: 7
-      - name: Publish test result to render-output-kelor-pagar branch
+      - name: Publish test result to render-output-buah-naga-lampu branch
         run: |
           cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git add -A && git commit -qm "test segment frames 60-179"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-kelor-pagar
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-buah-naga-lampu
   render-chunks:
     needs: test-segment
     runs-on: ubuntu-latest
@@ -95,8 +95,8 @@ jobs:
           ffmpeg -y -v error -f concat -safe 0 -i list.txt -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -r 30 out/silent-1080.mp4
           cp chunks/*.timing.json out/ || true
           ffprobe -v error -show_entries format=duration,size -of csv=p=0 out/silent-1080.mp4
-      - name: Publish silent video to render-output-kelor-pagar branch
+      - name: Publish silent video to render-output-buah-naga-lampu branch
         run: |
           cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git add -A && git commit -qm "silent 1080x1920 assembled from 12 chunks"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-kelor-pagar
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-buah-naga-lampu
