@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "kp-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: wide pagar kelor keliling rumah Darto+Aku"
+  },
+  {
+   "duration": 4,
+   "id": "kp-daun",
+   "snap": [
+    2
+   ],
+   "title": "Daun majemuk CU anak daun oval + polong"
+  },
+  {
+   "duration": 4,
+   "id": "kp-sayur",
+   "snap": [
+    2
+   ],
+   "title": "Mangkuk sayur bening + tampah daun"
+  },
+  {
+   "duration": 4,
+   "id": "kp-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff timbangan daun kering + uang tanpa papan"
+  },
+  {
+   "duration": 4,
+   "id": "kp-kambing",
+   "snap": [
+    2
+   ],
+   "title": "Malam kambing masuk pagar bolong makan sayur"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}

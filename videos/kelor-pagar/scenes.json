@@ -1,0 +1,295 @@
+{
+ "duration": 99.77,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Kelor-pagar VO selesai 99,77 dtk, KP_T+pose kamera disinkron kata pemicu VO (dimakan 1,94; bambu 7,45; dijemur 21,01/54,10; payoff totalnya 68,58 tanpa papan; malam 83,64). Warna alami disetujui. Tanpa THREE.Points dof=0. words.json format objek. Workflow PRODUCER_PLAYER_READY_TIMEOUT_MS 180000.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 5.75,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "wide pekarangan rumah dikelilingi pagar kelor 20 pohon batang ramping, Darto memetik daun Aku deadpan di jalan; slide CU daun majemuk di kata dimakan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-trigger",
+     "t": 0.35
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 5.75,
+   "t1": 11.65,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pagar besi abu-abu berjeruji Tetangga, kambing di luar pagar menoleh, ikat bambu dan papan kayu bahan pagar; slide ikat bambu",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-trigger",
+     "t": 6.1
+    }
+   ]
+  },
+  {
+   "id": "eskalasi",
+   "t0": 11.65,
+   "t1": 17.15,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "perbandingan bagus dulu pagar besi Tetangga bangga, lalu slide lebar dua pekarangan: pagar kelor Darto vs pagar besi Tetangga",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "eskalasi-trigger",
+     "t": 12.0
+    }
+   ]
+  },
+  {
+   "id": "petik-jemur",
+   "t0": 17.15,
+   "t1": 22.8,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto memetik tangkai daun kelor keranjang di kaki, tampah jemuran daun kering hijau di teras belakang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "petik-jemur-trigger",
+     "t": 17.5
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 22.8,
+   "t1": 29.07,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto bangga merentangkan tangan sepanjang pagar kelor mengelilingi rumah, Aku deadpan di samping",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-trigger",
+     "t": 23.15
+    }
+   ]
+  },
+  {
+   "id": "stek",
+   "t0": 29.07,
+   "t1": 35.93,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up stek batang kelor ditancapkan ke bedeng tanah, deretan stek bertunas timelapse jadi pagar hidup, ikat stek di samping",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "stek-trigger",
+     "t": 29.42
+    }
+   ]
+  },
+  {
+   "id": "daun-majemuk",
+   "t0": 35.93,
+   "t1": 44.3,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up daun majemuk kelor diorbit: tangkai bercabang anak daun oval kecil bertangkai terbaca satu-satu, polong panjang menjuntai",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "daun-majemuk-trigger",
+     "t": 36.28
+    }
+   ]
+  },
+  {
+   "id": "pangkas",
+   "t0": 44.3,
+   "t1": 50.5,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up gunting memangkas pucuk kelor sampai potongan terpisah jatuh mendarat di tanah, Darto di samping",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pangkas-trigger",
+     "t": 44.65
+    }
+   ]
+  },
+  {
+   "id": "sayur-jemur",
+   "t0": 50.5,
+   "t1": 56.62,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "mangkuk sayur bening daun kelor beruap di meja, tampah daun segar, slide tampah jemuran daun kering tetap hijau di teras",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sayur-jemur-trigger",
+     "t": 50.85
+    }
+   ]
+  },
+  {
+   "id": "pembeli",
+   "t0": 56.62,
+   "t1": 62.07,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pembeli datang menimbang daun kering hijau di timbangan piring, karung daun kering, Darto melayani Aku menyaksikan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pembeli-trigger",
+     "t": 56.97
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 62.07,
+   "t1": 72.55,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aerial pagar kelor 20 pohon mengelilingi pekarangan lalu slide timbangan daun kering dan uang di tangan Darto, tanpa papan angka",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-trigger",
+     "t": 62.42
+    }
+   ]
+  },
+  {
+   "id": "modal-nol",
+   "t0": 72.55,
+   "t1": 77.14,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "ikat stek batang kelor modal praktis nol di depan, Darto membalik daun di tampah jemuran, Aku deadpan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "modal-nol-trigger",
+     "t": 72.9
+    }
+   ]
+  },
+  {
+   "id": "twist-pangkas",
+   "t0": 77.14,
+   "t1": 83.64,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga memangkas kelor penutup celah pagar besinya sampai tinggal tunggul kering, tumpukan potongan, kambing menunggu di luar",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-pangkas-trigger",
+     "t": 77.49
+    }
+   ]
+  },
+  {
+   "id": "kambing-malam",
+   "t0": 83.64,
+   "t1": 90.11,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "malam langsung: kambing bertanduk berjanggut menyelinap lewat pagar bolong memakan bedeng sayur, bulan kunang-kunang jendela menyala",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "kambing-malam-trigger",
+     "t": 83.99
+    }
+   ]
+  },
+  {
+   "id": "menangis-penutup",
+   "t0": 90.11,
+   "t1": 99.77,
+   "type": "closing",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pagi Tetangga menangis tangan ke mata di pekarangan sayur habis kambing mengunyah, Darto melambai di pagar kelor, slide aerial penutup bookend",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "menangis-penutup-trigger",
+     "t": 90.46
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1042 @@
+{
+ "duration": 99.77,
+ "language": "id",
+ "text": "Kenapa Pak Darto menanam pagar yang bisa dimakan bukan pagar besi seperti tetangga sebelah rumahnya Biasanya pagar pekarangan dibuat dari bambu kayu atau besi supaya kambing tidak masuk Pagarku besi kuat dan rapi Pagarnya cuma batang kelor berdaun kecil kecil Anehnya pagar Pak Darto dipetik tiap bulan lalu daunnya dijemur di teras rumah Pagar ini bukan cuma pembatas Ini kebun sayur yang berdiri mengelilingi rumahku setiap hari Kelor ditanam dari stek batang tua ditancapkan berderet rapat lalu tumbuh jadi pagar hidup Daunnya majemuk anak daunnya oval kecil bertangkai dipetik bersama tangkainya yang muda Dipangkas teratur tiap beberapa bulan cabangnya makin banyak daun mudanya makin lebat dan mudah dipanen Sebagian dimasak jadi sayur bening keluarga Sisanya dijemur sampai kering tetap hijau Tapi daun kering bukan uang otomatis Harus ada pembeli yang memang mencarinya Dua puluh pohon memberi sepuluh kilo daun segar jadi dua kilo kering sebulan Enam puluh ribu sekilo totalnya seratus dua puluh ribu rupiah sebulan Modal steknya praktis nol Belum tenaga memetik dan menjemur daunnya Tetangga meniru terbalik: pagar besinya mahal kelornya dipangkas habis sampai mati Pagarnya bolong kambing masuk sayur di pekarangannya habis dimakan semalam Pagar besiku kuat tapi perutku yang kalah Pak Darto menanam pagar yang bisa dimakan supaya batas rumahnya ikut memberi makan",
+ "words": [
+  {
+   "word": "Kenapa",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": "Pak",
+   "start": 0.32,
+   "end": 0.46
+  },
+  {
+   "word": "Darto",
+   "start": 0.46,
+   "end": 0.86
+  },
+  {
+   "word": "menanam",
+   "start": 0.86,
+   "end": 1.3
+  },
+  {
+   "word": "pagar",
+   "start": 1.3,
+   "end": 1.66
+  },
+  {
+   "word": "yang",
+   "start": 1.66,
+   "end": 1.76
+  },
+  {
+   "word": "bisa",
+   "start": 1.76,
+   "end": 1.94
+  },
+  {
+   "word": "dimakan",
+   "start": 1.94,
+   "end": 2.42
+  },
+  {
+   "word": "bukan",
+   "start": 2.62,
+   "end": 3.1
+  },
+  {
+   "word": "pagar",
+   "start": 3.1,
+   "end": 3.4
+  },
+  {
+   "word": "besi",
+   "start": 3.4,
+   "end": 3.72
+  },
+  {
+   "word": "seperti",
+   "start": 3.72,
+   "end": 3.96
+  },
+  {
+   "word": "tetangga",
+   "start": 3.96,
+   "end": 4.48
+  },
+  {
+   "word": "sebelah",
+   "start": 4.48,
+   "end": 4.82
+  },
+  {
+   "word": "rumahnya",
+   "start": 4.82,
+   "end": 5.2
+  },
+  {
+   "word": "Biasanya",
+   "start": 5.75,
+   "end": 6.19
+  },
+  {
+   "word": "pagar",
+   "start": 6.19,
+   "end": 6.49
+  },
+  {
+   "word": "pekarangan",
+   "start": 6.49,
+   "end": 6.95
+  },
+  {
+   "word": "dibuat",
+   "start": 6.95,
+   "end": 7.33
+  },
+  {
+   "word": "dari",
+   "start": 7.33,
+   "end": 7.45
+  },
+  {
+   "word": "bambu",
+   "start": 7.45,
+   "end": 8.05
+  },
+  {
+   "word": "kayu",
+   "start": 8.31,
+   "end": 9.09
+  },
+  {
+   "word": "atau",
+   "start": 9.13,
+   "end": 9.35
+  },
+  {
+   "word": "besi",
+   "start": 9.35,
+   "end": 9.87
+  },
+  {
+   "word": "supaya",
+   "start": 9.91,
+   "end": 10.25
+  },
+  {
+   "word": "kambing",
+   "start": 10.25,
+   "end": 10.69
+  },
+  {
+   "word": "tidak",
+   "start": 10.69,
+   "end": 10.87
+  },
+  {
+   "word": "masuk",
+   "start": 10.87,
+   "end": 11.17
+  },
+  {
+   "word": "Pagarku",
+   "start": 11.65,
+   "end": 12.17
+  },
+  {
+   "word": "besi",
+   "start": 12.17,
+   "end": 12.55
+  },
+  {
+   "word": "kuat",
+   "start": 12.55,
+   "end": 12.85
+  },
+  {
+   "word": "dan",
+   "start": 12.85,
+   "end": 12.99
+  },
+  {
+   "word": "rapi",
+   "start": 12.99,
+   "end": 13.47
+  },
+  {
+   "word": "Pagarnya",
+   "start": 13.83,
+   "end": 14.45
+  },
+  {
+   "word": "cuma",
+   "start": 14.45,
+   "end": 14.69
+  },
+  {
+   "word": "batang",
+   "start": 14.69,
+   "end": 15.05
+  },
+  {
+   "word": "kelor",
+   "start": 15.05,
+   "end": 15.41
+  },
+  {
+   "word": "berdaun",
+   "start": 15.41,
+   "end": 15.87
+  },
+  {
+   "word": "kecil",
+   "start": 15.87,
+   "end": 16.13
+  },
+  {
+   "word": "kecil",
+   "start": 16.13,
+   "end": 16.55
+  },
+  {
+   "word": "Anehnya",
+   "start": 17.15,
+   "end": 17.61
+  },
+  {
+   "word": "pagar",
+   "start": 18.01,
+   "end": 18.37
+  },
+  {
+   "word": "Pak",
+   "start": 18.37,
+   "end": 18.49
+  },
+  {
+   "word": "Darto",
+   "start": 18.49,
+   "end": 18.81
+  },
+  {
+   "word": "dipetik",
+   "start": 18.81,
+   "end": 19.37
+  },
+  {
+   "word": "tiap",
+   "start": 19.37,
+   "end": 19.69
+  },
+  {
+   "word": "bulan",
+   "start": 19.69,
+   "end": 20.07
+  },
+  {
+   "word": "lalu",
+   "start": 20.23,
+   "end": 20.59
+  },
+  {
+   "word": "daunnya",
+   "start": 20.59,
+   "end": 21.01
+  },
+  {
+   "word": "dijemur",
+   "start": 21.01,
+   "end": 21.49
+  },
+  {
+   "word": "di",
+   "start": 21.49,
+   "end": 21.63
+  },
+  {
+   "word": "teras",
+   "start": 21.63,
+   "end": 21.97
+  },
+  {
+   "word": "rumah",
+   "start": 21.97,
+   "end": 22.15
+  },
+  {
+   "word": "Pagar",
+   "start": 22.8,
+   "end": 23.04
+  },
+  {
+   "word": "ini",
+   "start": 23.04,
+   "end": 23.34
+  },
+  {
+   "word": "bukan",
+   "start": 23.34,
+   "end": 23.66
+  },
+  {
+   "word": "cuma",
+   "start": 23.66,
+   "end": 23.9
+  },
+  {
+   "word": "pembatas",
+   "start": 23.9,
+   "end": 24.76
+  },
+  {
+   "word": "Ini",
+   "start": 24.96,
+   "end": 25.38
+  },
+  {
+   "word": "kebun",
+   "start": 25.38,
+   "end": 25.74
+  },
+  {
+   "word": "sayur",
+   "start": 25.74,
+   "end": 26.22
+  },
+  {
+   "word": "yang",
+   "start": 26.22,
+   "end": 26.38
+  },
+  {
+   "word": "berdiri",
+   "start": 26.38,
+   "end": 26.86
+  },
+  {
+   "word": "mengelilingi",
+   "start": 26.86,
+   "end": 27.44
+  },
+  {
+   "word": "rumahku",
+   "start": 27.44,
+   "end": 27.82
+  },
+  {
+   "word": "setiap",
+   "start": 27.82,
+   "end": 28.28
+  },
+  {
+   "word": "hari",
+   "start": 28.28,
+   "end": 28.5
+  },
+  {
+   "word": "Kelor",
+   "start": 29.07,
+   "end": 29.61
+  },
+  {
+   "word": "ditanam",
+   "start": 29.61,
+   "end": 30.09
+  },
+  {
+   "word": "dari",
+   "start": 30.09,
+   "end": 30.27
+  },
+  {
+   "word": "stek",
+   "start": 30.27,
+   "end": 30.55
+  },
+  {
+   "word": "batang",
+   "start": 30.55,
+   "end": 30.89
+  },
+  {
+   "word": "tua",
+   "start": 30.89,
+   "end": 31.13
+  },
+  {
+   "word": "ditancapkan",
+   "start": 31.53,
+   "end": 32.35
+  },
+  {
+   "word": "berderet",
+   "start": 32.35,
+   "end": 32.73
+  },
+  {
+   "word": "rapat",
+   "start": 32.73,
+   "end": 33.27
+  },
+  {
+   "word": "lalu",
+   "start": 33.55,
+   "end": 33.77
+  },
+  {
+   "word": "tumbuh",
+   "start": 33.77,
+   "end": 34.41
+  },
+  {
+   "word": "jadi",
+   "start": 34.41,
+   "end": 34.65
+  },
+  {
+   "word": "pagar",
+   "start": 34.65,
+   "end": 35.01
+  },
+  {
+   "word": "hidup",
+   "start": 35.01,
+   "end": 35.29
+  },
+  {
+   "word": "Daunnya",
+   "start": 35.93,
+   "end": 36.45
+  },
+  {
+   "word": "majemuk",
+   "start": 36.45,
+   "end": 37.15
+  },
+  {
+   "word": "anak",
+   "start": 37.79,
+   "end": 38.13
+  },
+  {
+   "word": "daunnya",
+   "start": 38.13,
+   "end": 38.59
+  },
+  {
+   "word": "oval",
+   "start": 38.59,
+   "end": 39.15
+  },
+  {
+   "word": "kecil",
+   "start": 39.61,
+   "end": 40.11
+  },
+  {
+   "word": "bertangkai",
+   "start": 40.43,
+   "end": 41.01
+  },
+  {
+   "word": "dipetik",
+   "start": 41.69,
+   "end": 42.25
+  },
+  {
+   "word": "bersama",
+   "start": 42.25,
+   "end": 42.79
+  },
+  {
+   "word": "tangkainya",
+   "start": 42.79,
+   "end": 43.31
+  },
+  {
+   "word": "yang",
+   "start": 43.31,
+   "end": 43.45
+  },
+  {
+   "word": "muda",
+   "start": 43.45,
+   "end": 43.83
+  },
+  {
+   "word": "Dipangkas",
+   "start": 44.3,
+   "end": 44.76
+  },
+  {
+   "word": "teratur",
+   "start": 44.76,
+   "end": 45.26
+  },
+  {
+   "word": "tiap",
+   "start": 45.26,
+   "end": 45.58
+  },
+  {
+   "word": "beberapa",
+   "start": 45.58,
+   "end": 45.9
+  },
+  {
+   "word": "bulan",
+   "start": 45.9,
+   "end": 46.46
+  },
+  {
+   "word": "cabangnya",
+   "start": 46.66,
+   "end": 47.18
+  },
+  {
+   "word": "makin",
+   "start": 47.18,
+   "end": 47.48
+  },
+  {
+   "word": "banyak",
+   "start": 47.48,
+   "end": 47.78
+  },
+  {
+   "word": "daun",
+   "start": 48.1,
+   "end": 48.28
+  },
+  {
+   "word": "mudanya",
+   "start": 48.28,
+   "end": 48.56
+  },
+  {
+   "word": "makin",
+   "start": 48.56,
+   "end": 48.92
+  },
+  {
+   "word": "lebat",
+   "start": 48.92,
+   "end": 49.22
+  },
+  {
+   "word": "dan",
+   "start": 49.22,
+   "end": 49.36
+  },
+  {
+   "word": "mudah",
+   "start": 49.36,
+   "end": 49.6
+  },
+  {
+   "word": "dipanen",
+   "start": 49.6,
+   "end": 49.98
+  },
+  {
+   "word": "Sebagian",
+   "start": 50.5,
+   "end": 51.06
+  },
+  {
+   "word": "dimasak",
+   "start": 51.06,
+   "end": 51.68
+  },
+  {
+   "word": "jadi",
+   "start": 51.68,
+   "end": 51.96
+  },
+  {
+   "word": "sayur",
+   "start": 51.96,
+   "end": 52.32
+  },
+  {
+   "word": "bening",
+   "start": 52.32,
+   "end": 52.58
+  },
+  {
+   "word": "keluarga",
+   "start": 52.58,
+   "end": 53.1
+  },
+  {
+   "word": "Sisanya",
+   "start": 53.52,
+   "end": 54.1
+  },
+  {
+   "word": "dijemur",
+   "start": 54.1,
+   "end": 54.84
+  },
+  {
+   "word": "sampai",
+   "start": 54.84,
+   "end": 55.04
+  },
+  {
+   "word": "kering",
+   "start": 55.04,
+   "end": 55.28
+  },
+  {
+   "word": "tetap",
+   "start": 55.28,
+   "end": 55.64
+  },
+  {
+   "word": "hijau",
+   "start": 55.64,
+   "end": 56.0
+  },
+  {
+   "word": "Tapi",
+   "start": 56.62,
+   "end": 56.929
+  },
+  {
+   "word": "daun",
+   "start": 56.929,
+   "end": 57.238
+  },
+  {
+   "word": "kering",
+   "start": 57.238,
+   "end": 57.671
+  },
+  {
+   "word": "bukan",
+   "start": 57.671,
+   "end": 58.041
+  },
+  {
+   "word": "uang",
+   "start": 58.041,
+   "end": 58.35
+  },
+  {
+   "word": "otomatis",
+   "start": 58.35,
+   "end": 58.906
+  },
+  {
+   "word": "Harus",
+   "start": 58.906,
+   "end": 59.277
+  },
+  {
+   "word": "ada",
+   "start": 59.277,
+   "end": 59.524
+  },
+  {
+   "word": "pembeli",
+   "start": 59.524,
+   "end": 60.019
+  },
+  {
+   "word": "yang",
+   "start": 60.019,
+   "end": 60.328
+  },
+  {
+   "word": "memang",
+   "start": 60.328,
+   "end": 60.76
+  },
+  {
+   "word": "mencarinya",
+   "start": 60.76,
+   "end": 61.44
+  },
+  {
+   "word": "Dua",
+   "start": 62.07,
+   "end": 62.3
+  },
+  {
+   "word": "puluh",
+   "start": 62.3,
+   "end": 62.644
+  },
+  {
+   "word": "pohon",
+   "start": 62.644,
+   "end": 62.988
+  },
+  {
+   "word": "memberi",
+   "start": 62.988,
+   "end": 63.448
+  },
+  {
+   "word": "sepuluh",
+   "start": 63.448,
+   "end": 63.907
+  },
+  {
+   "word": "kilo",
+   "start": 63.907,
+   "end": 64.194
+  },
+  {
+   "word": "daun",
+   "start": 64.194,
+   "end": 64.481
+  },
+  {
+   "word": "segar",
+   "start": 64.481,
+   "end": 64.825
+  },
+  {
+   "word": "jadi",
+   "start": 64.825,
+   "end": 65.112
+  },
+  {
+   "word": "dua",
+   "start": 65.112,
+   "end": 65.342
+  },
+  {
+   "word": "kilo",
+   "start": 65.342,
+   "end": 65.629
+  },
+  {
+   "word": "kering",
+   "start": 65.629,
+   "end": 66.031
+  },
+  {
+   "word": "sebulan",
+   "start": 66.031,
+   "end": 66.49
+  },
+  {
+   "word": "Enam",
+   "start": 67.02,
+   "end": 67.36
+  },
+  {
+   "word": "puluh",
+   "start": 67.36,
+   "end": 67.768
+  },
+  {
+   "word": "ribu",
+   "start": 67.768,
+   "end": 68.108
+  },
+  {
+   "word": "sekilo",
+   "start": 68.108,
+   "end": 68.584
+  },
+  {
+   "word": "totalnya",
+   "start": 68.584,
+   "end": 69.196
+  },
+  {
+   "word": "seratus",
+   "start": 69.196,
+   "end": 69.74
+  },
+  {
+   "word": "dua",
+   "start": 69.74,
+   "end": 70.012
+  },
+  {
+   "word": "puluh",
+   "start": 70.012,
+   "end": 70.42
+  },
+  {
+   "word": "ribu",
+   "start": 70.42,
+   "end": 70.76
+  },
+  {
+   "word": "rupiah",
+   "start": 70.76,
+   "end": 71.236
+  },
+  {
+   "word": "sebulan",
+   "start": 71.236,
+   "end": 71.78
+  },
+  {
+   "word": "Modal",
+   "start": 72.55,
+   "end": 72.75
+  },
+  {
+   "word": "steknya",
+   "start": 72.75,
+   "end": 73.15
+  },
+  {
+   "word": "praktis",
+   "start": 73.15,
+   "end": 73.55
+  },
+  {
+   "word": "nol",
+   "start": 73.55,
+   "end": 73.89
+  },
+  {
+   "word": "Belum",
+   "start": 74.31,
+   "end": 74.57
+  },
+  {
+   "word": "tenaga",
+   "start": 74.57,
+   "end": 74.97
+  },
+  {
+   "word": "memetik",
+   "start": 74.97,
+   "end": 75.49
+  },
+  {
+   "word": "dan",
+   "start": 75.49,
+   "end": 75.61
+  },
+  {
+   "word": "menjemur",
+   "start": 75.61,
+   "end": 76.11
+  },
+  {
+   "word": "daunnya",
+   "start": 76.11,
+   "end": 76.55
+  },
+  {
+   "word": "Tetangga",
+   "start": 77.14,
+   "end": 77.62
+  },
+  {
+   "word": "meniru",
+   "start": 77.62,
+   "end": 78.12
+  },
+  {
+   "word": "terbalik:",
+   "start": 78.12,
+   "end": 78.56
+  },
+  {
+   "word": "pagar",
+   "start": 78.8,
+   "end": 79.24
+  },
+  {
+   "word": "besinya",
+   "start": 79.24,
+   "end": 79.66
+  },
+  {
+   "word": "mahal",
+   "start": 79.66,
+   "end": 80.36
+  },
+  {
+   "word": "kelornya",
+   "start": 80.62,
+   "end": 81.34
+  },
+  {
+   "word": "dipangkas",
+   "start": 81.34,
+   "end": 82.02
+  },
+  {
+   "word": "habis",
+   "start": 82.02,
+   "end": 82.42
+  },
+  {
+   "word": "sampai",
+   "start": 82.42,
+   "end": 82.72
+  },
+  {
+   "word": "mati",
+   "start": 82.72,
+   "end": 83.16
+  },
+  {
+   "word": "Pagarnya",
+   "start": 83.64,
+   "end": 84.1
+  },
+  {
+   "word": "bolong",
+   "start": 84.1,
+   "end": 84.9
+  },
+  {
+   "word": "kambing",
+   "start": 85.16,
+   "end": 85.56
+  },
+  {
+   "word": "masuk",
+   "start": 85.56,
+   "end": 86.06
+  },
+  {
+   "word": "sayur",
+   "start": 86.64,
+   "end": 87.06
+  },
+  {
+   "word": "di",
+   "start": 87.06,
+   "end": 87.18
+  },
+  {
+   "word": "pekarangannya",
+   "start": 87.18,
+   "end": 87.88
+  },
+  {
+   "word": "habis",
+   "start": 87.88,
+   "end": 88.64
+  },
+  {
+   "word": "dimakan",
+   "start": 88.64,
+   "end": 89.02
+  },
+  {
+   "word": "semalam",
+   "start": 89.02,
+   "end": 89.44
+  },
+  {
+   "word": "Pagar",
+   "start": 90.11,
+   "end": 90.45
+  },
+  {
+   "word": "besiku",
+   "start": 90.45,
+   "end": 90.91
+  },
+  {
+   "word": "kuat",
+   "start": 90.91,
+   "end": 91.35
+  },
+  {
+   "word": "tapi",
+   "start": 91.47,
+   "end": 91.87
+  },
+  {
+   "word": "perutku",
+   "start": 91.87,
+   "end": 92.49
+  },
+  {
+   "word": "yang",
+   "start": 92.49,
+   "end": 92.67
+  },
+  {
+   "word": "kalah",
+   "start": 92.67,
+   "end": 93.19
+  },
+  {
+   "word": "Pak",
+   "start": 93.8,
+   "end": 94.078
+  },
+  {
+   "word": "Darto",
+   "start": 94.078,
+   "end": 94.494
+  },
+  {
+   "word": "menanam",
+   "start": 94.494,
+   "end": 95.049
+  },
+  {
+   "word": "pagar",
+   "start": 95.049,
+   "end": 95.466
+  },
+  {
+   "word": "yang",
+   "start": 95.466,
+   "end": 95.813
+  },
+  {
+   "word": "bisa",
+   "start": 95.813,
+   "end": 96.16
+  },
+  {
+   "word": "dimakan",
+   "start": 96.16,
+   "end": 96.715
+  },
+  {
+   "word": "supaya",
+   "start": 96.715,
+   "end": 97.2
+  },
+  {
+   "word": "batas",
+   "start": 97.2,
+   "end": 97.617
+  },
+  {
+   "word": "rumahnya",
+   "start": 97.617,
+   "end": 98.241
+  },
+  {
+   "word": "ikut",
+   "start": 98.241,
+   "end": 98.588
+  },
+  {
+   "word": "memberi",
+   "start": 98.588,
+   "end": 99.144
+  },
+  {
+   "word": "makan",
+   "start": 99.144,
+   "end": 99.56
+  }
+ ]
+}
