@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "hb-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: tumpukan hebel vs bata merah + nota CU"
+  },
+  {
+   "duration": 4,
+   "id": "hb-gabus",
+   "snap": [
+    2
+   ],
+   "title": "Gabus: paku jebol di hebel CU retak"
+  },
+  {
+   "duration": 4,
+   "id": "hb-nat",
+   "snap": [
+    2
+   ],
+   "title": "Nat perekat tipis trowel bergerigi CU"
+  },
+  {
+   "duration": 4,
+   "id": "hb-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff rumah siap cat + keranjang uang tanpa papan"
+  },
+  {
+   "duration": 4,
+   "id": "hb-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist adukan tebal meluber plester tebal"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
