@@ -1,0 +1,295 @@
+{
+ "duration": 97.37,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Buah-naga-lampu VO selesai 97,37 dtk 207 kata exact, BN_T+pose kamera sinkron kata pemicu (lampu hook, bunga putih, satu lampu, payoff empat ratus ribu tanpa papan, menguning, harga tinggi). Warna alami tidak neon still disetujui 19:39. Tanpa THREE.Points dof=0. words.json format objek + subtitle.ass lokal antisipasi overlay kosong. Workflow PRODUCER_PLAYER_READY_TIMEOUT_MS 180000 publish render-output-buah-naga-lampu.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 5.61,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "malam wide kebun 20 tiang beton berlampu kuning, Darto memeriksa sulur Aku deadpan; slide CU lampu di kata lampu",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-trigger",
+     "t": 0.35
+    }
+   ]
+  },
+  {
+   "id": "aturan",
+   "t0": 5.61,
+   "t1": 11.91,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "buah merah matang bersisik hijau di sulur, Darto memanen; slide CU buah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-trigger",
+     "t": 5.96
+    }
+   ]
+  },
+  {
+   "id": "eskalasi",
+   "t0": 11.91,
+   "t1": 17.71,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "perbandingan kebun Tetangga gelap lampu mati vs kebun Darto terang semalaman",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "eskalasi-trigger",
+     "t": 12.26
+    }
+   ]
+  },
+  {
+   "id": "bunga-mekar",
+   "t0": 17.71,
+   "t1": 23.64,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up bunga putih besar mekar malam utuh diorbit, timelapse kuncup membesar",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "bunga-mekar-trigger",
+     "t": 18.06
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "t0": 23.64,
+   "t1": 28.78,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto bangga menunjuk lampu lalu sulur, Aku deadpan di samping",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-trigger",
+     "t": 23.99
+    }
+   ]
+  },
+  {
+   "id": "hari-panjang",
+   "t0": 28.78,
+   "t1": 34.55,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "matahari terbit golden di atas kebun, slide CU kuncup di ujung sulur",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hari-panjang-trigger",
+     "t": 29.13
+    }
+   ]
+  },
+  {
+   "id": "senja-lampu",
+   "t0": 34.55,
+   "t1": 40.54,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "senja berubah malam, lampu kuning menyala satu-satu di sela tiang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "senja-lampu-trigger",
+     "t": 34.9
+    }
+   ]
+  },
+  {
+   "id": "satu-lampu",
+   "t0": 40.54,
+   "t1": 46.5,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up satu lampu kuning lembut diorbit, empat tiang di sekitarnya",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "satu-lampu-trigger",
+     "t": 40.89
+    }
+   ]
+  },
+  {
+   "id": "bunga-buah",
+   "t0": 46.5,
+   "t1": 51.39,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up bunga putih mekar berubah timelapse jadi buah merah bersisik hijau",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "bunga-buah-trigger",
+     "t": 46.85
+    }
+   ]
+  },
+  {
+   "id": "dewasa-muda",
+   "t0": 51.39,
+   "t1": 57.65,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "sulur dewasa berbuah dulu, lalu sulur muda kecil tanpa bunga",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dewasa-muda-trigger",
+     "t": 51.74
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "t0": 57.65,
+   "t1": 63.36,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aerial kebun berlampu dari atas, slide keranjang buah merah panen luar musim",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-trigger",
+     "t": 58.0
+    }
+   ]
+  },
+  {
+   "id": "timbangan",
+   "t0": 63.36,
+   "t1": 69.1,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "timbangan buah dan uang di tangan Darto, tanpa papan angka",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "timbangan-trigger",
+     "t": 63.71
+    }
+   ]
+  },
+  {
+   "id": "meteran",
+   "t0": 69.1,
+   "t1": 74.46,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "meteran listrik berputar, tiang beton dan bibit polybag modal nyata, Aku deadpan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "meteran-trigger",
+     "t": 69.45
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "t0": 74.46,
+   "t1": 87.87,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "kalender berganti, lampu Tetangga menyala terus, sulur menguning buah kecil tagihan listrik",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-trigger",
+     "t": 74.81
+    }
+   ]
+  },
+  {
+   "id": "menangis-penutup",
+   "t0": 87.87,
+   "t1": 97.37,
+   "type": "closing",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menangis tangan ke mata, Darto melambai; slide akhir aerial kebun berlampu bookend",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "menangis-penutup-trigger",
+     "t": 88.22
+    }
+   ]
+  }
+ ]
+}

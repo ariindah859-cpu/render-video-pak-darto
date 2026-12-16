@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "bn-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook: kebun 20 tiang berlampu malam Darto+Aku"
+  },
+  {
+   "duration": 4,
+   "id": "bn-bunga",
+   "snap": [
+    2
+   ],
+   "title": "Bunga putih mekar malam CU utuh"
+  },
+  {
+   "duration": 4,
+   "id": "bn-lampu",
+   "snap": [
+    2
+   ],
+   "title": "Satu lampu kuning empat tiang CU orbit"
+  },
+  {
+   "duration": 4,
+   "id": "bn-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff timbangan buah + uang tanpa papan"
+  },
+  {
+   "duration": 4,
+   "id": "bn-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist sulur menguning lampu sepanjang tahun"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
