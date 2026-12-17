@@ -380,6 +380,7 @@ function butterfly(x, y, z, color = '#f59e0b') {
   }
   g.add(cyl(0.035, 0.035, 0.34, toon('#3a2a1a'), 0, 0, 0, 0, 8)).children;
   g.children[g.children.length - 1].rotation.x = Math.PI / 2;
+  FX.push({ kind: 'butterfly', obj: g, x, y, z, seed: x * 1.7 + z });
   return g;
 }
 function cloud(x, y, z, s = 1) {
@@ -394,11 +395,225 @@ function cloud(x, y, z, s = 1) {
 const AKU = { skin: '#e0aa72', shirt: '#15803d', pants: '#334155', hat: 'none', hatColor: '#26221f' };
 const DARTO = { skin: '#b87a4e', shirt: '#2f7d33', pants: '#5b4632', hat: 'caping', hatColor: '#e0bd6e' };
 const TETANGGA = { skin: '#c98a5a', shirt: '#a84a24', pants: '#263238', hat: 'cap', hatColor: '#7a2e22' };
+// ---------- AKTING FILM EKSPRESIF (koreksi pengguna 17 Des 18:09) ----------
+// Karakter tidak boleh diam: tiap panel koreografi pose-to-pose cepat
+// tegas (aksi 3-5 frame lalu tahan, gestur tangan/kepala/badan, jalan/
+// berbalik/menunjuk/mengangkat botol/menanam/menangis/tertawa sesuai
+// adegan, mulut tertutup, tidak saling menembus). person() mendaftarkan
+// pemeran cerita (crew z>=20 di belakang kamera TIDAK didaftarkan, tetap
+// standby luar frame); actFrame(panel, waktu lokal) dipanggil bbFrame
+// tiap frame. Benda hanyut banjir, benih beterbangan, dan kupu-kupu juga
+// bergerak lewat FX.
+let ACTORS = [];
+let FX = [];
 function person(style, x, z, heading = 0, pose = {}, s = 1) {
   const c = new Character3D(style, 3.6, { heading });
   c.group.position.set(x, 0, z); c.group.scale.setScalar(s);
   c.pose({ armL: [-0.12, -0.18], armR: [-0.12, 0.18], ...pose });
+  if (z < 20) {
+    c._base = {
+      x, z, heading,
+      armL: [c.armL.rotation.x, c.armL.rotation.z],
+      armR: [c.armR.rotation.x, c.armR.rotation.z],
+      legL: c.legL.rotation.x, legR: c.legR.rotation.x,
+      head: [c.head.rotation.x, c.head.rotation.y, c.head.rotation.z],
+      lean: c.body.rotation.x, bodyY: c.body.position.y,
+    };
+    ACTORS.push(c);
+  }
   return c;
+}
+function holdProp(actor, prop) {
+  actor._prop = prop;
+  actor._propBase = { x: prop.position.x, y: prop.position.y, z: prop.position.z,
+    rx: prop.rotation.x, ry: prop.rotation.y, rz: prop.rotation.z };
+}
+const _clamp01 = (v) => Math.max(0, Math.min(1, v));
+const _smooth = (v) => { const u = _clamp01(v); return u * u * (3 - 2 * u); };
+// gelombang pose-to-pose: transit cepat, tahan di ujung (bukan goyang halus)
+const _snap = (lt, period, phase = 0) =>
+  Math.tanh(2.4 * Math.sin((lt / period + phase) * Math.PI * 2));
+// denyut aksi tegas: naik 0,12 dtk, tahan, turun
+const _pulse = (lt, start, dur) =>
+  _smooth((lt - start) / 0.12) * (1 - _smooth((lt - start - dur) / 0.18));
+// gerak masuk sekali jalan (0->1) dengan easing tegas
+const _enter = (lt, start, dur) => _smooth((lt - start) / dur);
+// terapkan delta akting ke pemeran di atas pose dasar panel
+function _act(c, d = {}) {
+  if (!c || !c._base) return;
+  const b = c._base;
+  const dx = d.dx || 0, dz = d.dz || 0;
+  c.group.position.set(b.x + dx, d.lift || 0, b.z + dz);
+  c.group.rotation.y = b.heading + (d.turn || 0);
+  const walk = d.walk || 0; // amplitudo ayun langkah saat berpindah
+  const swing = walk ? Math.sin((d.walkPhase || 0)) * 0.75 : 0;
+  c.legL.rotation.x = b.legL - swing + (d.legL || 0);
+  c.legR.rotation.x = b.legR + swing + (d.legR || 0);
+  c.armL.rotation.x = b.armL[0] + (d.armLx || 0) + swing * 0.55;
+  c.armL.rotation.z = b.armL[1] + (d.armLz || 0);
+  c.armR.rotation.x = b.armR[0] + (d.armRx || 0) - swing * 0.55;
+  c.armR.rotation.z = b.armR[1] + (d.armRz || 0);
+  c.head.rotation.x = b.head[0] + (d.headX || 0);
+  c.head.rotation.y = b.head[1] + (d.headY || 0);
+  c.head.rotation.z = b.head[2] + (d.headZ || 0);
+  c.body.rotation.x = b.lean + (d.lean || 0);
+  c.body.rotation.z = d.bodyZ || 0;
+  c.body.position.y = b.bodyY + (d.bodyY || 0) + (walk ? Math.abs(Math.sin(d.walkPhase || 0)) * 0.09 : 0);
+  if (c._prop && c._propBase) {
+    const pb = c._propBase, shake = d.propShake || 0;
+    c._prop.position.set(
+      pb.x + dx + (d.propDx || 0) + (shake ? Math.sin(ltGlobal * 34) * 0.05 * shake : 0),
+      pb.y + (d.lift || 0) + (d.propDy || 0) + (shake ? Math.abs(Math.sin(ltGlobal * 27)) * 0.07 * shake : 0),
+      pb.z + dz + (d.propDz || 0));
+    c._prop.rotation.set(pb.rx, pb.ry + (d.propSpin || 0), pb.rz + (d.propTilt || 0));
+  }
+}
+let ltGlobal = 0;
+function actFrame(idx, lt) {
+  ltGlobal = lt;
+  const A = ACTORS;
+  const jab = _snap(lt, 0.9);            // tusukan menunjuk berulang
+  const nod = _snap(lt, 1.1, 0.15);
+  const shakeNo = _snap(lt, 0.55);       // geleng kepala cepat
+  if (idx === 0) { // hook: Aku masuk menunjuk rak, Darto berbalik menyambut
+    const e = _enter(lt, 0, 1.1);
+    _act(A[0], { dx: -1.05 * (1 - e), walk: e < 1 ? 1 : 0, walkPhase: lt * 9,
+      armRx: -0.25 + jab * 0.28, headY: 0.35 * _snap(lt, 2.6), bodyZ: jab * 0.05 });
+    const e2 = _enter(lt, 0.7, 0.8);
+    _act(A[1], { turn: -0.55 * e2 + 0.3 * _enter(lt, 2.2, 0.7),
+      armRx: -0.9 * e2 + _snap(lt, 1.3, 0.3) * 0.35, armRz: 0.5 * e2,
+      headY: -0.3 * e2, bodyY: Math.abs(_snap(lt, 1.3, 0.3)) * 0.05 });
+  } else if (idx === 1) { // aturan: Aku menyusuri meja menunjuk tiap botol
+    const step = _enter(lt, 0.2, 4.6);
+    _act(A[0], { dx: step * 2.6, walk: (lt > 0.2 && lt < 4.8) ? 0.8 : 0, walkPhase: lt * 8,
+      armRx: jab * 0.3, armRz: _snap(lt, 1.7) * 0.45, headY: _snap(lt, 1.7, 0.1) * 0.4,
+      headX: 0.12 * nod, bodyZ: _snap(lt, 1.7) * 0.06 });
+  } else if (idx === 2) { // menuduh: Tetangga maju menuding, Darto mundur tangan terangkat
+    const e = _enter(lt, 0, 1.0);
+    _act(A[0], { dx: 0.85 * e, walk: e < 1 ? 1 : 0, walkPhase: lt * 9,
+      armRx: jab * 0.42, armLz: -0.5, lean: 0.14 + jab * 0.05,
+      headY: shakeNo * 0.18, bodyZ: jab * 0.07 });
+    const back = _enter(lt, 0.5, 0.7);
+    _act(A[1], { dx: 0.55 * back, dz: -0.3 * back,
+      armLx: -1.5 * back, armRx: -1.5 * back, armLz: -0.7 * back, armRz: 0.7 * back,
+      headY: shakeNo * 0.3, lean: -0.1 * back,
+      bodyY: _pulse(lt, 0.5, 0.4) * 0.16 });
+  } else if (idx === 3) { // menabur: Darto berjalan menabur ayunan lebar, Aku mengikuti
+    const travel = _snap(lt, 5.6, 0.05) * 1.15;
+    _act(A[0], { dx: travel, dz: 0.85, turn: _snap(lt, 5.6, 0.3) * 0.35,
+      walk: 0.75, walkPhase: lt * 7.5,
+      armRx: _snap(lt, 1.15) * 0.85, armRz: _snap(lt, 1.15, 0.12) * 0.55,
+      armLx: _snap(lt, 1.15, 0.5) * 0.3, lean: 0.1 + _snap(lt, 1.15) * 0.07,
+      headY: _snap(lt, 1.15, 0.1) * 0.35, bodyZ: _snap(lt, 1.15) * 0.08,
+      propDy: _snap(lt, 1.15, 0.5) * 0.12 });
+    _act(A[1], { dx: travel * 0.8, dz: 0.55, walk: 0.7, walkPhase: lt * 7.5 + 1.2,
+      armRx: jab * 0.3, headY: _snap(lt, 1.6) * 0.4, headX: 0.15 * nod });
+  } else if (idx === 4) { // reveal: Darto mengangkat botol ke kamera, menepuk label
+    const e = _enter(lt, 0.2, 0.9);
+    _act(A[0], { dz: 0.55 * e, walk: e < 1 ? 0.6 : 0, walkPhase: lt * 8,
+      armRx: -0.55 * e, armLx: -0.4 * e + _snap(lt, 0.8) * 0.3,
+      headX: -0.12 * e + nod * 0.1, lean: -0.05 * e,
+      propDy: 0.85 * e, propDz: 0.5 * e, propSpin: _snap(lt, 2.8) * 0.5 });
+  } else if (idx === 5) { // kacang: Darto menunjuk mengikuti rambatan ke atas, bangga
+    const up = _enter(lt, 0.3, 2.4);
+    _act(A[0], { dx: 0.7 * _enter(lt, 0.3, 2.4), walk: lt < 2.7 ? 0.55 : 0, walkPhase: lt * 7,
+      armRx: -1.15 * up + jab * 0.18, headX: -0.42 * up, lean: -0.08 * up,
+      armLx: -0.35, propDy: 0.4 * up,
+      bodyY: _pulse(lt, 3.2, 0.5) * 0.14 + _pulse(lt, 4.1, 0.5) * 0.14 });
+  } else if (idx === 6) { // Bu Tini/Pak Haji: Aku berbalik menunjuk cabai lalu kenikir
+    const side = _snap(lt, 2.2);
+    _act(A[0], { dx: side * 0.85, turn: side * 0.55, walk: 0.45, walkPhase: lt * 6.5,
+      armRx: jab * 0.3, armRz: side * 0.5, headY: side * 0.45,
+      bodyY: Math.abs(_snap(lt, 1.1)) * 0.06, lean: 0.06 });
+  } else if (idx === 7) { // nama tumbuh: Darto merayakan, lompat kecil berputar tertawa
+    const hop = Math.abs(Math.sin(lt * 4.6));
+    _act(A[0], { lift: hop * 0.22, turn: _snap(lt, 3.1) * 0.7,
+      armLx: _snap(lt, 0.85) * 0.55, armRx: _snap(lt, 0.85, 0.5) * 0.55,
+      armLz: -0.4 - hop * 0.3, armRz: 0.4 + hop * 0.3,
+      headX: -0.18 + Math.sin(lt * 9) * 0.09, bodyZ: Math.sin(lt * 9) * 0.07,
+      legL: hop * 0.35, legR: -hop * 0.3 });
+  } else if (idx === 8) { // botol Bapak: Darto memeluk botol, Aku mendekat menunduk
+    const e = _enter(lt, 0.4, 1.2);
+    _act(A[0], { turn: -0.4 * _pulse(lt, 2.6, 2.2) + 0.25 * _enter(lt, 6.5, 1.2),
+      armRx: -0.35 * e, armLx: -0.35 * e, headX: 0.22 * e + nod * 0.06,
+      lean: 0.1 * e, bodyZ: Math.sin(lt * 1.7) * 0.045,
+      propDy: 0.38 * e, propDz: -0.12 * e });
+    const e2 = _enter(lt, 1.2, 1.6);
+    _act(A[1], { dx: 0.8 * e2, walk: e2 < 1 ? 0.6 : 0, walkPhase: lt * 7,
+      armLx: -0.8 * e2, armRx: -0.8 * e2, headX: 0.3 * e2, lean: 0.12 * e2 });
+  } else if (idx === 9) { // BANJIR: Tetangga mengarungi air panik, tangan melambai
+    const wade = _enter(lt, 0, 6.5);
+    _act(A[0], { dx: -2.6 * wade, dz: 0.9 * wade, turn: 0.5 * wade,
+      walk: 1, walkPhase: lt * 6.2,
+      legL: Math.max(0, Math.sin(lt * 6.2)) * 0.55, legR: Math.max(0, -Math.sin(lt * 6.2)) * 0.55,
+      armLx: _snap(lt, 0.7) * 0.8, armRx: _snap(lt, 0.7, 0.5) * 0.8,
+      armLz: -0.55, armRz: 0.55, headY: shakeNo * 0.45, headX: 0.15,
+      lean: 0.14, bodyZ: Math.sin(lt * 6.2) * 0.09 });
+  } else if (idx === 10) { // benih basah: Tetangga berlutut menyendok, menangis mengusap mata
+    const kneel = _enter(lt, 0.2, 0.9);
+    const wipe = _pulse(lt, 2.4, 1.1) + _pulse(lt, 4.3, 1.1);
+    _act(A[0], { bodyY: -0.55 * kneel, legL: -0.9 * kneel, legR: -0.55 * kneel,
+      lean: 0.3 * kneel - 0.12 * wipe,
+      armLx: _snap(lt, 1.3) * 0.55 - 1.15 * wipe, armRx: _snap(lt, 1.3, 0.5) * 0.55 - 1.15 * wipe,
+      armLz: 0.35 * wipe, armRz: -0.35 * wipe,
+      headX: 0.25 * kneel - 0.3 * wipe, headY: shakeNo * 0.22,
+      bodyZ: Math.sin(lt * 7.5) * 0.05 });
+  } else if (idx === 11) { // membagi: Darto menuang ke tangan Tetangga, Tetangga membungkuk terima kasih
+    const pour = _snap(lt, 2.6, 0.1);
+    _act(A[0], { dx: 0.45 * _enter(lt, 0.3, 1.0), turn: 0.3,
+      armRx: -0.5 + pour * 0.55, armRz: pour * 0.4, armLx: _snap(lt, 1.3) * 0.3,
+      headY: 0.25, headX: 0.12 * nod, lean: 0.08 });
+    const bow = _pulse(lt, 2.8, 1.4) + _pulse(lt, 6.2, 1.4);
+    _act(A[1], { dx: -0.45 * _enter(lt, 0.3, 1.0), turn: -0.3,
+      armLx: -0.35 + _snap(lt, 2.6, 0.6) * 0.25, armRx: -0.35 - _snap(lt, 2.6, 0.6) * 0.25,
+      lean: 0.38 * bow, headX: 0.35 * bow, bodyY: -0.12 * bow });
+  } else if (idx === 12) { // menanam bersama: menggali-menekan tanah bergeser sepanjang bedengan
+    const dig = _snap(lt, 1.05);
+    const travel = _enter(lt, 0.4, 5.2) * 1.5;
+    _act(A[0], { dx: travel, walk: 0.35, walkPhase: lt * 5,
+      armRx: dig * 0.75, armLx: -dig * 0.4, lean: 0.16 + dig * 0.14,
+      headX: 0.2 + dig * 0.12, bodyY: -Math.abs(dig) * 0.1 });
+    const dig2 = _snap(lt, 1.05, 0.5);
+    _act(A[1], { dx: travel, walk: 0.35, walkPhase: lt * 5 + 1,
+      armLx: dig2 * 0.75, armRx: -dig2 * 0.4, lean: 0.16 + dig2 * 0.14,
+      headX: 0.2 + dig2 * 0.12, headY: _pulse(lt, 3.4, 0.9) * -0.5,
+      bodyY: -Math.abs(dig2) * 0.1 });
+  } else if (idx === 13) { // twist: Tetangga menuang mengguncang botol, tertawa bangga berputar
+    const shake = _pulse(lt, 0.4, 3.4) + _pulse(lt, 5.2, 3.0);
+    _act(A[0], { turn: _snap(lt, 4.4) * 0.5, lift: Math.abs(Math.sin(lt * 5.2)) * 0.1 * shake,
+      armRx: _snap(lt, 0.6) * 0.5, armLx: jab * 0.4, armLz: -0.5,
+      headX: -0.3 * shake + Math.sin(lt * 10) * 0.08, bodyZ: Math.sin(lt * 10) * 0.06,
+      propShake: shake, propTilt: _snap(lt, 0.6) * 0.22 });
+  } else if (idx === 14) { // dua halaman: saling melambai, lompat merayakan ke kamera
+    const wave = _snap(lt, 0.75);
+    const hop = Math.abs(Math.sin(lt * 4.2));
+    _act(A[0], { lift: hop * 0.16, turn: 0.35 * _snap(lt, 2.4),
+      armRx: wave * 0.6, armRz: 0.45, armLx: jab * 0.35,
+      headY: 0.3 * _snap(lt, 2.4), bodyZ: Math.sin(lt * 8.4) * 0.05 });
+    _act(A[1], { lift: Math.abs(Math.cos(lt * 4.2)) * 0.16, turn: -0.35 * _snap(lt, 2.4),
+      armLx: -wave * 0.6, armLz: -0.45, armRx: -jab * 0.35,
+      headY: -0.3 * _snap(lt, 2.4), bodyZ: -Math.sin(lt * 8.4) * 0.05 });
+  }
+  // FX bergerak: kupu-kupu terbang, benih jatuh berulang, hanyut banjir
+  for (const f of FX) {
+    if (f.kind === 'butterfly') {
+      f.obj.position.set(f.x + Math.sin(lt * 0.9 + f.seed) * 0.85,
+        f.y + Math.sin(lt * 2.6 + f.seed) * 0.28, f.z + Math.cos(lt * 0.7 + f.seed) * 0.4);
+      f.obj.rotation.y = Math.cos(lt * 0.9 + f.seed) * 0.9;
+      const flap = 0.25 + Math.abs(Math.sin(lt * 13 + f.seed)) * 0.85;
+      if (f.obj.children[0]) f.obj.children[0].rotation.z = -flap;
+      if (f.obj.children[1]) f.obj.children[1].rotation.z = flap;
+    } else if (f.kind === 'seedfall') {
+      const u = (lt * f.speed + f.seed) % 1;
+      f.obj.position.set(f.x + u * f.dx, f.y - u * f.dy, f.z);
+      f.obj.visible = u < 0.92;
+    } else if (f.kind === 'drift') {
+      const u = ((lt * f.speed + f.seed) % 1.6) - 0.8;
+      f.obj.position.set(f.x + u * f.dx, f.y + Math.sin(lt * 2.2 + f.seed * 9) * 0.06, f.z + u * f.dz);
+      f.obj.rotation.z = f.rz + Math.sin(lt * 1.8 + f.seed * 7) * 0.14;
+      f.obj.rotation.y = f.ry + Math.sin(lt * 0.9 + f.seed * 5) * 0.25;
+    }
+  }
 }
 // ---------- LATAR BELAKANG SET DUNIA (koreksi pengguna 17 Des 02:56) ----------
 // Bagian belakang tidak boleh kosong: pepohonan/hutan berlapis, siluet
@@ -645,6 +860,14 @@ function floodSet(scene) {
       -8 + i * 1.8 + rnd(i) * 0.7, 0.98, -2.9 + (rnd(i + 5) - .5) * 0.8);
     crest.scale.set(2.2, 0.18, 0.5); crest.castShadow = false; scene.add(crest);
   }
+  // benda hanyut benar-benar terbawa arus (aktin film: air hidup)
+  for (const [obj, sp] of [[fb, 0.05], [fb2, 0.07], [can, 0.09], [sandal, 0.11],
+      [ember, 0.06], [branch, 0.04], [fb3, 0.08], [fb4, 0.05], [sandal2, 0.1],
+      [basket, 0.045], [plank, 0.035], [gayung, 0.09]]) {
+    FX.push({ kind: 'drift', obj, x: obj.position.x, y: obj.position.y, z: obj.position.z,
+      rz: obj.rotation.z, ry: obj.rotation.y, dx: 2.6, dz: 0.8, speed: sp,
+      seed: (obj.position.x * 0.37 + obj.position.z * 0.61) % 1 });
+  }
 }
 
 // ---------- SYUTING DI SET DUNIA KECAMATAN (17 Des 2026) ----------
@@ -745,9 +968,11 @@ const PANELS = [
       s.add(bedengan(-1.8, 1.9, 5.2, 0.12), bedengan(3.4, -0.6, 4.6, 0.12), fence(0, -3.6, 13, 0));
       const darto = person(DARTO, 0.4, 1.15, 0.25, { armR: [-1.5, 0.75], armL: [-0.85, -0.25], head: [0.22, 0.25, 0], lean: 0.1 });
       const held = bottle('Mak Sari', 'kacang', 0.8); held.position.set(0.25, 2.0, 2.25); held.rotation.z = 0.5;
-      s.add(darto.group, held);
-      for (let i = 0; i < 16; i++) { // benih beterbangan dari tangan
+      holdProp(darto, held); s.add(darto.group, held);
+      for (let i = 0; i < 16; i++) { // benih beterbangan dari tangan, jatuh berulang
         const sd = sph(0.05, toon('#c98a5a'), 1.1 + rnd(i * 3) * 1.9, 2.5 - rnd(i + 4) * 1.5, 1.9 + (rnd(i + 9) - .5) * 0.9);
+        FX.push({ kind: 'seedfall', obj: sd, x: 0.9 + rnd(i * 3) * 0.8, y: 2.7, z: sd.position.z,
+          dx: 1.5 + rnd(i) * 0.9, dy: 2.2, speed: 0.85, seed: rnd(i * 7) });
         s.add(sd);
       }
       const aku = person(AKU, -2.3, 2.9, 0.6, { armR: [-0.9, 0.4], head: [0.1, 0.45, 0.08] });
@@ -758,14 +983,14 @@ const PANELS = [
       s.add(shelf(3.9, 0.05, -1.9, -0.3));
       const darto = person(DARTO, -0.7, 1.9, 0.18, { armR: [-1.35, 0.15], armL: [-1.15, -0.55], head: [0.18, 0.1, 0] });
       const held = bottle('Mak Sari', 'kacang', 1.05); held.position.set(0.15, 1.85, 2.75);
-      s.add(darto.group, held, pot(-3.6, 0, 1, 1.1), kenikir(4.9, 2.2, 1.15));
+      holdProp(darto, held); s.add(darto.group, held, pot(-3.6, 0, 1, 1.1), kenikir(4.9, 2.2, 1.15));
     }, cam: [[0.2, 4.4, 11.9], [0.2, 2.5, 0]] },
   { id: 'mak-sari-kacang', build(s) { // 6 botol Mak Sari = kacang panjang
       base(s, false); s.add(house(-9.8, -9.4, 0.4), fence(1, -3.8, 12, 0), tree(9, -4.4, 1.05));
       s.add(kacangPlant(2.6, 0.2, 1.25), kacangPlant(5.1, -1.4, 1.05), bedengan(3.6, 1.8, 5.4, 0.05));
       const darto = person(DARTO, -1.15, 2, 0.45, { armR: [-1.4, 0.3], head: [0, 0.4, 0] });
       const held = bottle('Mak Sari', 'kacang', 1); held.position.set(0.05, 2.1, 2.75);
-      s.add(darto.group, held, butterfly(4.4, 4.3, 1.8));
+      holdProp(darto, held); s.add(darto.group, held, butterfly(4.4, 4.3, 1.8));
     }, cam: [[0.6, 4.6, 12.0], [0.8, 2.35, 0]] },
   { id: 'bu-tini-pak-haji', build(s) { // 7 Bu Tini cabai, Pak Haji kenikir
       base(s, false); s.add(house(11, -10.6, -0.35), fence(-1, -3.8, 12, 0), coconut(-8.8, -4.6, 1));
@@ -788,6 +1013,7 @@ const PANELS = [
       s.add(shelf(4.0, 0.05, -1.8, -0.32));
       const darto = person(DARTO, -0.9, 2.1, 0.22, { armR: [-1.3, 0.1], armL: [-1.25, -0.5], head: [0.3, 0.05, 0.1] });
       const held = bottle('Bapak', 'bapak', 0.95, 0.4); held.position.set(0.05, 1.95, 2.95);
+      holdProp(darto, held);
       const aku = person(AKU, -2.6, 2.7, 0.55, { armL: [-0.55, -0.35], armR: [-0.55, 0.35], head: [0.18, 0.4, 0.12] });
       s.add(darto.group, held, aku.group, pot(5.6, 0, 1.6, 1));
     }, cam: [[-0.3, 4.4, 11.9], [-0.2, 2.5, 0]] },
@@ -816,8 +1042,12 @@ const PANELS = [
       const darto = person(DARTO, -2.05, 2.6, 0.75, { armR: [-1.5, 0.15], armL: [-1.1, -0.3], head: [0.15, 0.45, 0] });
       const tet = person(TETANGGA, 2.15, 2.7, -0.75, { armL: [-1.45, -0.15], armR: [-1.1, 0.3], head: [0.2, -0.45, 0] });
       // benih berpindah tangan ke tangan di tengah
-      for (let i = 0; i < 10; i++)
-        s.add(sph(0.055, toon('#d9b96a'), (rnd(i) - .5) * 0.7, 2.55 - rnd(i + 3) * 0.35, 3.35 + (rnd(i + 7) - .5) * 0.4));
+      for (let i = 0; i < 10; i++) {
+        const sd = sph(0.055, toon('#d9b96a'), (rnd(i) - .5) * 0.7, 2.55 - rnd(i + 3) * 0.35, 3.35 + (rnd(i + 7) - .5) * 0.4);
+        FX.push({ kind: 'seedfall', obj: sd, x: -0.55 + (rnd(i) - .5) * 0.3, y: 2.75, z: sd.position.z,
+          dx: 1.15, dy: 0.55, speed: 0.55, seed: rnd(i * 11) });
+        s.add(sd);
+      }
       s.add(darto.group, tet.group, pot(-4.8, 0, 0.8, 1.05));
     }, cam: [[0, 4.6, 12.5], [0, 2.5, 0.2]] },
   { id: 'menanam-bersama', build(s) { // 15 menanam benih ayah bersama di tanah basah
@@ -836,10 +1066,15 @@ const PANELS = [
       s.add(table(0.4, 2.2, 3.8));
       const big = bottle('TETANGGA', 'campur', 1.35, 0.85); big.position.set(0.9, 1.4, 2.15); s.add(big);
       const pour = bottle('Mak Sari', 'kacang', 0.95); pour.position.set(-0.35, 3.35, 2.3); pour.rotation.z = 2.2; s.add(pour);
-      for (let i = 0; i < 12; i++)
-        s.add(sph(0.05, toon(['#c98a5a', '#e8d9a8', '#6e4a2a'][i % 3]), 0.55 + (rnd(i) - .5) * 0.35, 3.15 - i * 0.09, 2.25));
+      // prop dipegang Tetangga (dibuat sesudah baris ini) — didaftarkan di bawah
+      for (let i = 0; i < 12; i++) {
+        const sd = sph(0.05, toon(['#c98a5a', '#e8d9a8', '#6e4a2a'][i % 3]), 0.55 + (rnd(i) - .5) * 0.35, 3.15 - i * 0.09, 2.25);
+        FX.push({ kind: 'seedfall', obj: sd, x: 0.55 + (rnd(i) - .5) * 0.3, y: 3.2, z: 2.25,
+          dx: 0.15, dy: 1.25, speed: 1.15, seed: i / 12 });
+        s.add(sd);
+      }
       const tet = person(TETANGGA, -1.85, 3, 0.5, { armR: [-2.9, 0.55], armL: [-0.8, -0.4], head: [0.1, 0.35, -0.18] });
-      s.add(tet.group);
+      holdProp(tet, pour); s.add(tet.group);
     }, cam: [[0.2, 4.8, 12.3], [0.2, 2.4, 0]] },
   { id: 'dua-halaman-hijau', build(s) { // 18 nama Bapak tumbuh hijau di dua halaman
       base(s, false);
@@ -1234,6 +1469,7 @@ function bbFrame(t: number, u: number, shot: any) {
     if (bbGroup) bbStage.scene.remove(bbGroup);
     bbGroup = new THREE.Group();
     bbGroup.scale.setScalar(0.6);
+    ACTORS = []; FX = [];
     PANELS[idx].build(bbGroup);
     bbStage.scene.add(bbGroup);
   }
@@ -1255,6 +1491,10 @@ function bbFrame(t: number, u: number, shot: any) {
   const e = k * k * (3 - 2 * k);
   const off = 1 - e;
   const pos = [cam[0][0] + off * 2.4, cam[0][1] + off * 0.7, cam[0][2] + off * 3.0];
+  // AKTING FILM EKSPRESIF (koreksi pengguna 17 Des 18:09): karakter
+  // bergerak pose-to-pose tiap frame, tidak diam seperti still.
+  const BB_T0 = [0,5.58,11.47,16.34,22.63,28.43,33.88,38.87,45.0,57.01,65.18,71.0,81.66,87.92,98.52];
+  actFrame(idx, Math.max(0, t - BB_T0[idx]));
   bbStage.look(pos, cam[1], 38);
   bbStage.dof(0);
 }
