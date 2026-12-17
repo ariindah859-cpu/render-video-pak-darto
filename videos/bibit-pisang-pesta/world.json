@@ -1,0 +1,10 @@
+{
+ "shots": [
+  {"duration": 4, "id": "bp-hook", "snap": [2], "title": "Hook memanggul bibit pisang"},
+  {"duration": 4, "id": "bp-tanam", "snap": [2], "title": "Menanam di halaman"},
+  {"duration": 4, "id": "bp-layu", "snap": [2], "title": "Buket layu"},
+  {"duration": 4, "id": "bp-tandan", "snap": [2], "title": "Setandan pisang pertama"},
+  {"duration": 4, "id": "bp-penutup", "snap": [2], "title": "Dua halaman pisang"}
+ ],
+ "style": "2.5d_cartoon"
+}

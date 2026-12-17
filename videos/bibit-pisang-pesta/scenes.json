@@ -1,0 +1,295 @@
+{
+ "duration": 107.002,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Bibit pisang pesta VO nyata 107.00 dtk 210 kata 18/18, TANPA payoff. Still revisi hijab DISETUJUI pengguna 17 Des 22:19 WIB. Gerakan karakter sesuai cerita bukan asal gerak (catatan 21:37), akting film ekspresif. Trigger kata pemicu [3.312, 7.502, 13.66, 22.475, 29.103, 31.473, 38.907, 44.117, 47.82, 53.774, 61.984, 66.955, 74.329, 82.394, 89.867]. words.json objek w/t0/t1, subtitle.ass antisipasi. Tanpa THREE.Points dof=0.",
+ "scenes": [
+  {
+   "id": "hook-bibit-dipanggul",
+   "t0": 0,
+   "t1": 5.87,
+   "type": "question",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "hook-bibit-dipanggul",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-bibit-dipanggul-trigger",
+     "t": 3.312
+    }
+   ]
+  },
+  {
+   "id": "aturan-amplop-buket",
+   "t0": 5.87,
+   "t1": 12.63,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aturan-amplop-buket",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-amplop-buket-trigger",
+     "t": 7.502
+    }
+   ]
+  },
+  {
+   "id": "tetangga-mengejek",
+   "t0": 12.63,
+   "t1": 18.84,
+   "type": "comparison",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "tetangga-mengejek",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetangga-mengejek-trigger",
+     "t": 13.66
+    }
+   ]
+  },
+  {
+   "id": "darto-melewati-prasmanan",
+   "t0": 18.84,
+   "t1": 26.51,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "darto-melewati-prasmanan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "darto-melewati-prasmanan-trigger",
+     "t": 22.475
+    }
+   ]
+  },
+  {
+   "id": "reveal-rumah-baru",
+   "t0": 26.51,
+   "t1": 30.32,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "reveal-rumah-baru",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-rumah-baru-trigger",
+     "t": 29.103
+    }
+   ]
+  },
+  {
+   "id": "menanam-di-halaman",
+   "t0": 30.32,
+   "t1": 35.73,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "menanam-di-halaman",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "menanam-di-halaman-trigger",
+     "t": 31.473
+    }
+   ]
+  },
+  {
+   "id": "pisang-beranak",
+   "t0": 35.73,
+   "t1": 42.66,
+   "type": "object",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pisang-beranak",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pisang-beranak-trigger",
+     "t": 38.907
+    }
+   ]
+  },
+  {
+   "id": "keluarga-bertambah",
+   "t0": 42.66,
+   "t1": 47.78,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "keluarga-bertambah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "keluarga-bertambah-trigger",
+     "t": 44.117
+    }
+   ]
+  },
+  {
+   "id": "daun-buah-anakan",
+   "t0": 47.78,
+   "t1": 53.28,
+   "type": "object",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "daun-buah-anakan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "daun-buah-anakan-trigger",
+     "t": 47.82
+    }
+   ]
+  },
+  {
+   "id": "buket-tetangga",
+   "t0": 53.28,
+   "t1": 59.34,
+   "type": "comparison",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "buket-tetangga",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "buket-tetangga-trigger",
+     "t": 53.774
+    }
+   ]
+  },
+  {
+   "id": "buket-layu",
+   "t0": 59.34,
+   "t1": 64.79,
+   "type": "comparison",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "buket-layu",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "buket-layu-trigger",
+     "t": 61.984
+    }
+   ]
+  },
+  {
+   "id": "jantung-pisang",
+   "t0": 64.79,
+   "t1": 71.14,
+   "type": "object",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "jantung-pisang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "jantung-pisang-trigger",
+     "t": 66.955
+    }
+   ]
+  },
+  {
+   "id": "tandan-pertama",
+   "t0": 71.14,
+   "t1": 77.62,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "tandan-pertama",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tandan-pertama-trigger",
+     "t": 74.329
+    }
+   ]
+  },
+  {
+   "id": "darto-menerima",
+   "t0": 77.62,
+   "t1": 88.741,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "darto-menerima",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "darto-menerima-trigger",
+     "t": 82.394
+    }
+   ]
+  },
+  {
+   "id": "dua-halaman-pisang",
+   "t0": 88.741,
+   "t1": 107.002,
+   "type": "closing",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "dua-halaman-pisang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dua-halaman-pisang-trigger",
+     "t": 89.867
+    }
+   ]
+  }
+ ]
+}
