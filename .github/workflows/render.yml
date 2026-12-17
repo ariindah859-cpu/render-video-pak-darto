@@ -1,4 +1,4 @@
-name: render-tumpangsari-jagung-kacang
+name: render-sekam-bakar
 on:
   push:
     branches: [main]
@@ -6,11 +6,13 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: render-tumpangsari-jagung-kacang
+  group: render-sekam-bakar
   cancel-in-progress: false
 env:
-  TOTAL_FRAMES: "2980"
+  TOTAL_FRAMES: "3144"
   CHUNKS: "12"
+  # Dunia tumpangsari berat: inisialisasi bisa >45 dtk di runner (pelajaran rumpun bambu)
+  PRODUCER_PLAYER_READY_TIMEOUT_MS: "180000"
 jobs:
   # No job-level `if: env...` here: the env context is not available in
   # jobs.<id>.if, so such a workflow is rejected and nothing runs.
@@ -19,8 +21,6 @@ jobs:
   test-segment:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    env:
-      PRODUCER_PLAYER_READY_TIMEOUT_MS: "180000"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -42,17 +42,15 @@ jobs:
           name: test-segment
           path: out/
           retention-days: 7
-      - name: Publish test result to render-output-tumpangsari-jagung-kacang branch
+      - name: Publish test result to render-output-sekam-bakar branch
         run: |
           cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git add -A && git commit -qm "test segment frames 60-179"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-tumpangsari-jagung-kacang
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-sekam-bakar
   render-chunks:
     needs: test-segment
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    env:
-      PRODUCER_PLAYER_READY_TIMEOUT_MS: "180000"
     strategy:
       fail-fast: false
       matrix:
@@ -78,8 +76,6 @@ jobs:
     needs: render-chunks
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    env:
-      PRODUCER_PLAYER_READY_TIMEOUT_MS: "180000"
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -95,8 +91,8 @@ jobs:
           ffmpeg -y -v error -f concat -safe 0 -i list.txt -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -r 30 out/silent-1080.mp4
           cp chunks/*.timing.json out/ || true
           ffprobe -v error -show_entries format=duration,size -of csv=p=0 out/silent-1080.mp4
-      - name: Publish silent video to render-output-tumpangsari-jagung-kacang branch
+      - name: Publish silent video to render-output-sekam-bakar branch
         run: |
           cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git add -A && git commit -qm "silent 1080x1920 assembled from 12 chunks"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-tumpangsari-jagung-kacang
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-sekam-bakar
