@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "bb-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook rak botol label nama"
+  },
+  {
+   "duration": 4,
+   "id": "bb-banjir",
+   "snap": [
+    2
+   ],
+   "title": "Banjir hanyut hancur"
+  },
+  {
+   "duration": 4,
+   "id": "bb-bagi",
+   "snap": [
+    2
+   ],
+   "title": "Membagi benih"
+  },
+  {
+   "duration": 4,
+   "id": "bb-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist campur"
+  },
+  {
+   "duration": 4,
+   "id": "bb-penutup",
+   "snap": [
+    2
+   ],
+   "title": "Dua halaman hijau"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
