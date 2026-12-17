@@ -1,0 +1,295 @@
+{
+ "duration": 102.96,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Botol benih VO nyata 102,96 dtk 210 kata exact 18/18 segmen (transkrip whisper bersih hanya narasi), TANPA payoff. Scene dari awal beat, trigger kata pemicu (botol 0,40; jagung 7,27; lupa 12,67; tepat 18,32; label 22,63; kacang 30,10; cabai 35,28; lagi 40,83; terkecil 45,51; BANJIR 58,11 close-up air hanyut hancur; basah 65,70; membuka 71,58; menanam 84,08; dicampur 90,19; dua halaman 101,59). Still revisi latar DISETUJUI pengguna 17 Des 03:08 WIB, syuting set Dunia Kecamatan sutradara+crew luar frame, rumah skala nyata wajah tanpa bintil, warna dunia cerah menarik. words.json objek w/t0/t1, subtitle.ass antisipasi. Tanpa THREE.Points dof=0.",
+ "scenes": [
+  {
+   "id": "hook-rak-botol",
+   "t0": 0,
+   "t1": 5.58,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "rak botol label nama orang di teras, Aku menunjuk Darto",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-rak-botol-trigger",
+     "t": 0.402
+    }
+   ]
+  },
+  {
+   "id": "aturan-label-tanaman",
+   "t0": 5.58,
+   "t1": 11.47,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "botol label JAGUNG KACANG CABAI di meja",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-label-tanaman-trigger",
+     "t": 7.266
+    }
+   ]
+  },
+  {
+   "id": "tetangga-menuduh",
+   "t0": 11.47,
+   "t1": 16.34,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menuduh lupa, menunjuk botol Mak Sari",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetangga-menuduh-trigger",
+     "t": 12.674
+    }
+   ]
+  },
+  {
+   "id": "ambil-tepat-menabur",
+   "t0": 16.34,
+   "t1": 22.63,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto menabur benih botol Mak Sari di kebun",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "ambil-tepat-menabur-trigger",
+     "t": 18.317
+    }
+   ]
+  },
+  {
+   "id": "reveal-label-pemberi",
+   "t0": 22.63,
+   "t1": 28.43,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto memegang botol Mak Sari, label untuk pemberinya",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-label-pemberi-trigger",
+     "t": 22.63
+    }
+   ]
+  },
+  {
+   "id": "mak-sari-kacang",
+   "t0": 28.43,
+   "t1": 33.88,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "botol Mak Sari + kacang panjang menjalar berpolong",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "mak-sari-kacang-trigger",
+     "t": 30.098
+    }
+   ]
+  },
+  {
+   "id": "bu-tini-pak-haji",
+   "t0": 33.88,
+   "t1": 38.87,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "botol Bu Tini cabai merah + Pak Haji kenikir oranye",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "bu-tini-pak-haji-trigger",
+     "t": 35.28
+    }
+   ]
+  },
+  {
+   "id": "nama-tumbuh-lagi",
+   "t0": 38.87,
+   "t1": 45.0,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "kebun kacang cabai kenikir tumbuh, Darto tangan terangkat",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "nama-tumbuh-lagi-trigger",
+     "t": 40.831
+    }
+   ]
+  },
+  {
+   "id": "botol-bapak-disisakan",
+   "t0": 45.0,
+   "t1": 57.01,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "botol terkecil Bapak di tangan Darto, disisakan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "botol-bapak-disisakan-trigger",
+     "t": 45.512
+    }
+   ]
+  },
+  {
+   "id": "banjir-closeup",
+   "t0": 57.01,
+   "t1": 65.18,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "BANJIR close-up: air beriak mengalir, botol kaleng sandal ember ranting hanyut, pot pecah pagar roboh bedengan terkikis",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "banjir-closeup-trigger",
+     "t": 58.114
+    }
+   ]
+  },
+  {
+   "id": "tetangga-benih-basah",
+   "t0": 65.18,
+   "t1": 71.0,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menangis di genangan, benih basah tumpah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetangga-benih-basah-trigger",
+     "t": 65.696
+    }
+   ]
+  },
+  {
+   "id": "membuka-membagi",
+   "t0": 71.0,
+   "t1": 81.66,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "tiga botol dibuka, benih dibagi tangan ke tangan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "membuka-membagi-trigger",
+     "t": 71.575
+    }
+   ]
+  },
+  {
+   "id": "menanam-bersama",
+   "t0": 81.66,
+   "t1": 87.92,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "menanam benih Bapak bersama di tanah basah",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "menanam-bersama-trigger",
+     "t": 84.075
+    }
+   ]
+  },
+  {
+   "id": "twist-campur",
+   "t0": 87.92,
+   "t1": 98.52,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menuang semua benih ke botol TETANGGA, kebun campur aduk",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-campur-trigger",
+     "t": 90.191
+    }
+   ]
+  },
+  {
+   "id": "dua-halaman-hijau",
+   "t0": 98.52,
+   "t1": 102.96,
+   "type": "closing",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "dua halaman hijau bedengan bibit, Darto Tetangga melambai",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dua-halaman-hijau-trigger",
+     "t": 101.594
+    }
+   ]
+  }
+ ]
+}
