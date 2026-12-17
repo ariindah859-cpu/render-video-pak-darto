@@ -220,20 +220,49 @@ const skbTree = (b: SkbBatch, M: SkbMats, x: number, z: number, s: number, seed:
         0.85 * s, 0.70 * s, 0.75 * s));
   }
 };
-// Bangunan penggilingan/rumah: dinding krem cerah, atap terakota, jendela biru.
+// Bangunan penggilingan/rumah skala nyata: dinding krem cerah, atap
+// pelana PRISMA PADAT terakota (koreksi pengguna 17 Des 16:21 WIB:
+// atap lama dua bidang tipis terbaca hilang/kosong dari depan karena
+// bubungan searah pandang dan segitiga pelananya tidak berdinding).
+// Bubungan kini membujur kiri-kanan, bidang genteng depan terlihat utuh
+// menempel lisplang di puncak dinding, gable tertutup prisma padat.
 const skbBuilding = (b: SkbBatch, M: SkbMats, cx: number, cz: number, s = 1, door = true) => {
-  skbBox(b, M.wall, cx, 1.05 * s, cz, 3.4 * s, 2.1 * s, 0.5 * s);
-  // atap pelana terakota cerah: dua bidang miring bertemu bubungan
-  for (const sgn of [-1, 1])
-    b.add(new THREE.BoxGeometry(2.15 * s, 0.12 * s, 1.05 * s), M.roof,
-      skbEuler4(cx + sgn * 0.92 * s, 2.52 * s, cz, 0, 0, sgn * -0.52, 1, 1, 1));
-  skbBox(b, M.roofDark, cx, 3.02 * s, cz, 0.22 * s, 0.14 * s, 1.05 * s);
-  skbBox(b, M.roofDark, cx, 2.16 * s, cz + 0.30 * s, 3.7 * s, 0.14 * s, 0.5 * s);
-  if (door) skbBox(b, M.door, cx - 0.95 * s, 0.72 * s, cz + 0.27 * s, 0.72 * s, 1.44 * s, 0.06);
-  for (const dx of [0.35, 1.25]) {
-    skbBox(b, M.window, cx + dx * s, 1.35 * s, cz + 0.27 * s, 0.62 * s, 0.72 * s, 0.06);
-    skbBox(b, M.woodDark, cx + dx * s, 1.35 * s, cz + 0.31 * s, 0.06, 0.72 * s, 0.03);
-    skbBox(b, M.woodDark, cx + dx * s, 1.35 * s, cz + 0.31 * s, 0.62 * s, 0.06, 0.03);
+  const W = 4.4 * s, D = 2.4 * s, wallH = 2.6 * s, over = 0.34 * s, roofH = 1.25 * s;
+  skbBox(b, M.woodDark, cx, 0.14 * s, cz, W + 0.24 * s, 0.28 * s, D + 0.24 * s); // fondasi
+  skbBox(b, M.wall, cx, wallH / 2 + 0.1 * s, cz, W, wallH, D);
+  // lisplang kayu keliling menutup sambungan atap-dinding
+  skbBox(b, M.woodDark, cx, wallH + 0.06 * s, cz, W + over * 2 + 0.08 * s, 0.18 * s, D + over * 2 + 0.08 * s);
+  // prisma segitiga padat: segitiga di bidang kedalaman-tinggi,
+  // diekstrusi sepanjang lebar rumah, duduk di puncak dinding
+  const tri = new THREE.Shape();
+  tri.moveTo(-D / 2 - over, 0); tri.lineTo(D / 2 + over, 0); tri.lineTo(0, roofH); tri.closePath();
+  const prismGeo = new THREE.ExtrudeGeometry(tri, { depth: W + over * 2, bevelEnabled: false });
+  prismGeo.translate(0, 0, -(W + over * 2) / 2);
+  b.add(prismGeo, M.roof, skbEuler4(cx, wallH + 0.12 * s, cz, 0, Math.PI / 2, 0, 1, 1, 1));
+  // alur genteng bidang depan: garis mendatar + alur turun lereng
+  for (let i = 1; i <= 3; i++) {
+    const u = i / 4, gy = wallH + 0.12 * s + roofH * u, gz = cz + (D / 2 + over) * (1 - u) + 0.02 * s;
+    skbBoxSeg(b, M.roofDark, [cx - W / 2 - over, gy, gz], [cx + W / 2 + over, gy, gz], 0.035 * s);
+  }
+  for (let i = -4; i <= 4; i++) {
+    const gx = cx + i * (W / 9);
+    skbBoxSeg(b, M.roofDark, [gx, wallH + 0.14 * s, cz + D / 2 + over + 0.02 * s],
+      [gx, wallH + 0.12 * s + roofH - 0.04 * s, cz + 0.03 * s], 0.028 * s);
+  }
+  // bubungan bulat sepanjang puncak
+  b.add(new THREE.CylinderGeometry(0.13 * s, 0.13 * s, W + over * 2 + 0.06 * s, 10), M.roofDark,
+    skbEuler4(cx, wallH + 0.12 * s + roofH + 0.02 * s, cz, 0, 0, Math.PI / 2, 1, 1, 1));
+  const fz = cz + D / 2;
+  if (door) {
+    skbBox(b, M.woodDark, cx - 1.35 * s, 1.06 * s, fz + 0.03 * s, 0.98 * s, 2.06 * s, 0.07);
+    skbBox(b, M.door, cx - 1.35 * s, 1.02 * s, fz + 0.07 * s, 0.84 * s, 1.94 * s, 0.07);
+    b.add(skbOvalGeo, M.coin, skbMat4(cx - 1.05 * s, 1.02 * s, fz + 0.13 * s, 0.055 * s, 0.055 * s, 0.055 * s));
+  }
+  for (const dx of [0.15, 1.45]) {
+    skbBox(b, M.woodDark, cx + dx * s, 1.62 * s, fz + 0.03 * s, 0.92 * s, 1.12 * s, 0.07);
+    skbBox(b, M.window, cx + dx * s, 1.62 * s, fz + 0.07 * s, 0.78 * s, 0.98 * s, 0.07);
+    skbBox(b, M.woodDark, cx + dx * s, 1.62 * s, fz + 0.12 * s, 0.06 * s, 0.98 * s, 0.04);
+    skbBox(b, M.woodDark, cx + dx * s, 1.62 * s, fz + 0.12 * s, 0.78 * s, 0.06 * s, 0.04);
   }
 };
 // Gerobak kayu roda dua untuk angkut karung.
@@ -341,6 +370,12 @@ const skbInit = (w: World) => {
   for (let i = 0; i < 15; i++) {
     skbTree(b, M, skbX(i) - 3.3, -6.6 - (i % 3), 1.10 + (i % 4) * 0.15, i * 1.7);
     skbTree(b, M, skbX(i) + 3.4, -7.6 - ((i + 1) % 3), 0.95 + (i % 3) * 0.17, i * 2.3);
+    // latar belakang tidak kosong: siluet rumah warga beratap pelana
+    // utuh + barisan pepohonan di belakang tiap set
+    skbBuilding(b, M, skbX(i) - 5.1, -10.6, 0.60, false);
+    skbBuilding(b, M, skbX(i) + 5.2, -11.2, 0.52, false);
+    skbTree(b, M, skbX(i) - 1.7, -9.4, 1.35, i * 3.1);
+    skbTree(b, M, skbX(i) + 1.9, -10.0, 1.25, i * 4.3);
     // halaman tanah hangat terang tiap set
     skbBox(b, M.yard, skbX(i), 0.045, 0.2, 6.5, 0.09, 5.9);
     for (let k = 0; k < 6; k++) {
