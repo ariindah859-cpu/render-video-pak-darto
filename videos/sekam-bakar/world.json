@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "sb-hook",
+   "snap": [
+    2
+   ],
+   "title": "Hook gundukan hitam cerobong berasap"
+  },
+  {
+   "duration": 4,
+   "id": "sb-cerobong",
+   "snap": [
+    2
+   ],
+   "title": "Cerobong api merambat"
+  },
+  {
+   "duration": 4,
+   "id": "sb-siram",
+   "snap": [
+    2
+   ],
+   "title": "Siram penghentian uap"
+  },
+  {
+   "duration": 4,
+   "id": "sb-payoff",
+   "snap": [
+    2
+   ],
+   "title": "Payoff timbangan keranjang uang"
+  },
+  {
+   "duration": 4,
+   "id": "sb-twist",
+   "snap": [
+    2
+   ],
+   "title": "Twist bakar terbuka api besar"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}

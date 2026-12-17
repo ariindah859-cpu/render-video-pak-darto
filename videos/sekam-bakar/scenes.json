@@ -1,0 +1,295 @@
+{
+ "duration": 104.781,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Sekam bakar VO nyata 104,781 dtk 210 kata exact (seg01 gemini-2.5, seg02-17 gemini-3.8, transkrip bersih hanya narasi); scene dari awal beat, kamera slide 0,35 tiba kata pemicu (hitam 2,43; abu 10,74; dijaga 13,54; dikarungi 21,82; apinya 29,15; cerobong 31,88; utuh 41,22; menyiram 45,17; pot 52,99; lahan 57,79; karung 63,94; empat ratus ribu 70,78 payoff tanpa papan; transport 77,30; terbuka 84,25; aerial terbang 97,08). WARNA CERAH MENARIK BUKAN GELAP BUKAN NEON draf+still disetujui 16 Des 21:38. words.json format objek w/t0/t1, subtitle.ass lokal antisipasi overlay kosong. Tanpa THREE.Points dof=0.",
+ "scenes": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 5.781,
+   "type": "question",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "halaman penggilingan cerah: gundukan sekam keemasan + gundukan hitam cerobong berasap tipis, Aku deadpan Darto siap menyiram; slide gundukan hitam",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-trigger",
+     "t": 2.434
+    }
+   ]
+  },
+  {
+   "id": "abu-tertiup",
+   "t0": 5.781,
+   "t1": 12.831,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aturan kampung: gundukan abu pucat tertiup angin, Tetangga; slide abu + angin",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "abu-tertiup-trigger",
+     "t": 10.741
+    }
+   ]
+  },
+  {
+   "id": "sampah-dijaga",
+   "t0": 12.831,
+   "t1": 18.301,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Tetangga menuduh sampah kok dijaga, Darto santai di sisi gundukan hitam cerobong; slide gundukan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sampah-dijaga-trigger",
+     "t": 13.544
+    }
+   ]
+  },
+  {
+   "id": "pembeli-karung",
+   "t0": 18.301,
+   "t1": 25.341,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "karung arang dikarungi rapi diangkut gerobak pembeli media tanam pot; slide karung gerobak",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pembeli-karung-trigger",
+     "t": 21.815
+    }
+   ]
+  },
+  {
+   "id": "reveal-arang",
+   "t0": 25.341,
+   "t1": 30.271,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "reveal: tampah arang hitam utuh vs tampah sekam keemasan, Darto menunjuk; slide CU tampah arang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-arang-trigger",
+     "t": 29.154
+    }
+   ]
+  },
+  {
+   "id": "cerobong",
+   "t0": 30.271,
+   "t1": 36.391,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "sekam mengelilingi cerobong drum, api kecil pangkal merambat udara terbatas, asap tipis; slide cerobong",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "cerobong-trigger",
+     "t": 31.881
+    }
+   ]
+  },
+  {
+   "id": "arang-utuh",
+   "t0": 36.391,
+   "t1": 42.781,
+   "type": "object",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "close-up butiran arang sekam hitam bentuk kulit gabah utuh berpori di tampah; slide CU butiran hero",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "arang-utuh-trigger",
+     "t": 41.218
+    }
+   ]
+  },
+  {
+   "id": "siram-berhenti",
+   "t0": 42.781,
+   "t1": 49.141,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "Darto menyiram air menghentikan api, uap naik, genangan di kaki gundukan; slide siraman",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "siram-berhenti-trigger",
+     "t": 45.166
+    }
+   ]
+  },
+  {
+   "id": "pot-media",
+   "t0": 49.141,
+   "t1": 55.121,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pot terakota tanaman hijau segar media campur arang, karung terbuka; slide pot",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pot-media-trigger",
+     "t": 52.991
+    }
+   ]
+  },
+  {
+   "id": "lahan-aman",
+   "t0": 55.121,
+   "t1": 61.741,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "lahan aman jauh rumah latar, pagar, bendera angin, ember siap; slide bendera + ember",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "lahan-aman-trigger",
+     "t": 57.787
+    }
+   ]
+  },
+  {
+   "id": "dua-puluh-karung",
+   "t0": 61.741,
+   "t1": 68.211,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "barisan dua puluh karung media tanam ringan, Darto menghitung; slide barisan karung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dua-puluh-karung-trigger",
+     "t": 63.94
+    }
+   ]
+  },
+  {
+   "id": "payoff-uang",
+   "t0": 68.211,
+   "t1": 75.171,
+   "type": "process",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "timbangan arang + keranjang uang tanpa papan, payoff lewat narasi; slide timbangan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-uang-trigger",
+     "t": 70.782
+    }
+   ]
+  },
+  {
+   "id": "transport-jujur",
+   "t0": 75.171,
+   "t1": 81.671,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "jujur: gerobak transport karung, pot media tanam sendiri; slide gerobak",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "transport-jujur-trigger",
+     "t": 77.3
+    }
+   ]
+  },
+  {
+   "id": "twist-terbuka",
+   "t0": 81.671,
+   "t1": 88.351,
+   "type": "comparison",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "twist: Tetangga bakar terbuka tanpa cerobong api besar bangga; slide api besar",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-terbuka-trigger",
+     "t": 84.249
+    }
+   ]
+  },
+  {
+   "id": "abu-menangis",
+   "t0": 88.351,
+   "t1": 104.781,
+   "type": "closing",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "abu putih tertiup angin, Tetangga menangis karung kosong, Darto melambai sisi karung arang + pot; slide akhir aerial",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "abu-menangis-trigger",
+     "t": 89.965
+    }
+   ]
+  }
+ ]
+}
