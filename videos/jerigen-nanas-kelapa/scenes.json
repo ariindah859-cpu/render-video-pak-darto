@@ -1,0 +1,295 @@
+{
+ "duration": 97.74,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Jerigen nanas kelapa VO nyata 97.74 dtk 211 kata 18/18, payoff jujur perlindungan tanpa papan. Draf+still revisi DISETUJUI pengguna 18 Des 11:24 WIB. Gerakan sesuai cerita bukan asal gerak, akting film ekspresif. Trigger kata pemicu [1.637, 6.806, 14.199, 19.215, 24.11, 28.732, 33.9, 39.957, 45.709, 51.054, 57.195, 61.868, 66.237, 72.245, 76.043]. words.json objek w/t0/t1, subtitle.ass antisipasi. Tanpa THREE.Points dof=0.",
+ "scenes": [
+  {
+   "id": "hook-jerigen-digantung",
+   "t0": 0,
+   "t1": 5.92,
+   "type": "question",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "hook-jerigen-digantung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-jerigen-digantung-trigger",
+     "t": 1.637
+    }
+   ]
+  },
+  {
+   "id": "aturan-semprot-biarkan",
+   "t0": 5.92,
+   "t1": 12.48,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aturan-semprot-biarkan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aturan-semprot-biarkan-trigger",
+     "t": 6.806
+    }
+   ]
+  },
+  {
+   "id": "tetangga-mengejek-suguhan",
+   "t0": 12.48,
+   "t1": 17.35,
+   "type": "comparison",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "tetangga-mengejek-suguhan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetangga-mengejek-suguhan-trigger",
+     "t": 14.199
+    }
+   ]
+  },
+  {
+   "id": "mengikat-jerigen",
+   "t0": 17.35,
+   "t1": 22.73,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "mengikat-jerigen",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "mengikat-jerigen-trigger",
+     "t": 19.215
+    }
+   ]
+  },
+  {
+   "id": "reveal-perangkap",
+   "t0": 22.73,
+   "t1": 27.78,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "reveal-perangkap",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-perangkap-trigger",
+     "t": 24.11
+    }
+   ]
+  },
+  {
+   "id": "kumbang-menggerek-pucuk",
+   "t0": 27.78,
+   "t1": 33.98,
+   "type": "object",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "kumbang-menggerek-pucuk",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "kumbang-menggerek-pucuk-trigger",
+     "t": 28.732
+    }
+   ]
+  },
+  {
+   "id": "aroma-menarik-kumbang",
+   "t0": 33.98,
+   "t1": 39.14,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "aroma-menarik-kumbang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "aroma-menarik-kumbang-trigger",
+     "t": 33.9
+    }
+   ]
+  },
+  {
+   "id": "sulit-keluar-lubang",
+   "t0": 39.14,
+   "t1": 44.33,
+   "type": "object",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "sulit-keluar-lubang",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sulit-keluar-lubang-trigger",
+     "t": 39.957
+    }
+   ]
+  },
+  {
+   "id": "pagi-menurunkan-jerigen",
+   "t0": 44.33,
+   "t1": 49.95,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pagi-menurunkan-jerigen",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pagi-menurunkan-jerigen-trigger",
+     "t": 45.709
+    }
+   ]
+  },
+  {
+   "id": "tetangga-memasang-jerigen",
+   "t0": 49.95,
+   "t1": 55.39,
+   "type": "comparison",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "tetangga-memasang-jerigen",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetangga-memasang-jerigen-trigger",
+     "t": 51.054
+    }
+   ]
+  },
+  {
+   "id": "sanitasi-batang-lapuk",
+   "t0": 55.39,
+   "t1": 60.91,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "sanitasi-batang-lapuk",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sanitasi-batang-lapuk-trigger",
+     "t": 57.195
+    }
+   ]
+  },
+  {
+   "id": "sarang-di-batang-lapuk",
+   "t0": 60.91,
+   "t1": 65.4,
+   "type": "object",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "sarang-di-batang-lapuk",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "sarang-di-batang-lapuk-trigger",
+     "t": 61.868
+    }
+   ]
+  },
+  {
+   "id": "payoff-modal-jerigen-bekas",
+   "t0": 65.4,
+   "t1": 70.49,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "payoff-modal-jerigen-bekas",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "payoff-modal-jerigen-bekas-trigger",
+     "t": 66.237
+    }
+   ]
+  },
+  {
+   "id": "perangkap-dan-sanitasi",
+   "t0": 70.49,
+   "t1": 75.29,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "perangkap-dan-sanitasi",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "perangkap-dan-sanitasi-trigger",
+     "t": 72.245
+    }
+   ]
+  },
+  {
+   "id": "twist-pucuk-tetap-bolong",
+   "t0": 75.29,
+   "t1": 97.74,
+   "type": "closing",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "twist-pucuk-tetap-bolong",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-pucuk-tetap-bolong-trigger",
+     "t": 76.043
+    }
+   ]
+  }
+ ]
+}
