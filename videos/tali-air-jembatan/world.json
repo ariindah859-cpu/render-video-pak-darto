@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "ta-hook",
+   "snap": [
+    2
+   ],
+   "title": "hook"
+  },
+  {
+   "duration": 4,
+   "id": "ta-kuning",
+   "snap": [
+    2
+   ],
+   "title": "kuning"
+  },
+  {
+   "duration": 4,
+   "id": "ta-kentongan",
+   "snap": [
+    2
+   ],
+   "title": "kentongan"
+  },
+  {
+   "duration": 4,
+   "id": "ta-banjir",
+   "snap": [
+    2
+   ],
+   "title": "banjir"
+  },
+  {
+   "duration": 4,
+   "id": "ta-twist",
+   "snap": [
+    2
+   ],
+   "title": "twist"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}

@@ -1,0 +1,295 @@
+{
+ "duration": 94.581,
+ "format": "9:16",
+ "fps": 30,
+ "style": "2.5d_cartoon",
+ "subtitleOnly": true,
+ "notes": "Tali pengukur air VO nyata 94.58 dtk 203 kata 18/18, payoff keselamatan bukan pengganti peringatan resmi tanpa papan. Still 3D revisi tanpa tembusan DISETUJUI pengguna 18 Des 22:27 WIB. Gerakan sesuai cerita, akting ekspresif, banjir jelas. Trigger [0.864, 5.853, 11.024, 15.706, 20.462, 24.206, 29.723, 34.695, 39.28, 44.126, 48.638, 57.164, 62.383, 67.168, 72.52]. words.json w/t0/t1. Tanpa THREE.Points dof=0.",
+ "scenes": [
+  {
+   "id": "hook-tali-berpita",
+   "t0": 0,
+   "t1": 4.74,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "hook-tali-berpita",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hook-tali-berpita-trigger",
+     "t": 0.864
+    }
+   ]
+  },
+  {
+   "id": "warga-panik-air-masuk",
+   "t0": 4.74,
+   "t1": 9.69,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "warga-panik-air-masuk",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "warga-panik-air-masuk-trigger",
+     "t": 5.853
+    }
+   ]
+  },
+  {
+   "id": "tetangga-hiasan-lomba",
+   "t0": 9.69,
+   "t1": 13.56,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "tetangga-hiasan-lomba",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tetangga-hiasan-lomba-trigger",
+     "t": 11.024
+    }
+   ]
+  },
+  {
+   "id": "mengencangkan-ikatan",
+   "t0": 13.56,
+   "t1": 19.04,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "mengencangkan-ikatan",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "mengencangkan-ikatan-trigger",
+     "t": 15.706
+    }
+   ]
+  },
+  {
+   "id": "reveal-penanda-tinggi-air",
+   "t0": 19.04,
+   "t1": 23.83,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "reveal-penanda-tinggi-air",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "reveal-penanda-tinggi-air-trigger",
+     "t": 20.462
+    }
+   ]
+  },
+  {
+   "id": "pita-hijau-air-biasa",
+   "t0": 23.83,
+   "t1": 29.23,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pita-hijau-air-biasa",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pita-hijau-air-biasa-trigger",
+     "t": 24.206
+    }
+   ]
+  },
+  {
+   "id": "pita-kuning-waspada",
+   "t0": 29.23,
+   "t1": 34.43,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pita-kuning-waspada",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pita-kuning-waspada-trigger",
+     "t": 29.723
+    }
+   ]
+  },
+  {
+   "id": "pita-merah-bersiap-pergi",
+   "t0": 34.43,
+   "t1": 38.7,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "pita-merah-bersiap-pergi",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "pita-merah-bersiap-pergi-trigger",
+     "t": 34.695
+    }
+   ]
+  },
+  {
+   "id": "hujan-air-naik-kuning",
+   "t0": 38.7,
+   "t1": 43.04,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "hujan-air-naik-kuning",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "hujan-air-naik-kuning-trigger",
+     "t": 39.28
+    }
+   ]
+  },
+  {
+   "id": "kentongan-warga-bergegas",
+   "t0": 43.04,
+   "t1": 48.34,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "kentongan-warga-bergegas",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "kentongan-warga-bergegas-trigger",
+     "t": 44.126
+    }
+   ]
+  },
+  {
+   "id": "banjir-hanyut-rusak",
+   "t0": 48.34,
+   "t1": 54.07,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "banjir-hanyut-rusak",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "banjir-hanyut-rusak-trigger",
+     "t": 48.638
+    }
+   ]
+  },
+  {
+   "id": "barang-selamat-tempat-tinggi",
+   "t0": 54.07,
+   "t1": 59.83,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "barang-selamat-tempat-tinggi",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "barang-selamat-tempat-tinggi-trigger",
+     "t": 57.164
+    }
+   ]
+  },
+  {
+   "id": "bukan-pengganti-resmi",
+   "t0": 59.83,
+   "t1": 65.52,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "bukan-pengganti-resmi",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "bukan-pengganti-resmi-trigger",
+     "t": 62.383
+    }
+   ]
+  },
+  {
+   "id": "cek-tali-setiap-sore",
+   "t0": 65.52,
+   "t1": 72.56,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "cek-tali-setiap-sore",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "cek-tali-setiap-sore-trigger",
+     "t": 67.168
+    }
+   ]
+  },
+  {
+   "id": "twist-pita-acak-bingung",
+   "t0": 72.56,
+   "t1": 94.581,
+   "type": "process",
+   "mood": "warm",
+   "ambience": [
+    "wind"
+   ],
+   "title": "",
+   "visual": "twist-pita-acak-bingung",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "twist-pita-acak-bingung-trigger",
+     "t": 72.52
+    }
+   ]
+  }
+ ]
+}
