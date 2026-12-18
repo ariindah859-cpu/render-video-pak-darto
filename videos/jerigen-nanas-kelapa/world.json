@@ -1,0 +1,45 @@
+{
+ "shots": [
+  {
+   "duration": 4,
+   "id": "jn-hook",
+   "snap": [
+    2
+   ],
+   "title": "hook"
+  },
+  {
+   "duration": 4,
+   "id": "jn-kumbang",
+   "snap": [
+    2
+   ],
+   "title": "kumbang"
+  },
+  {
+   "duration": 4,
+   "id": "jn-pagi",
+   "snap": [
+    2
+   ],
+   "title": "pagi"
+  },
+  {
+   "duration": 4,
+   "id": "jn-sanitasi",
+   "snap": [
+    2
+   ],
+   "title": "sanitasi"
+  },
+  {
+   "duration": 4,
+   "id": "jn-twist",
+   "snap": [
+    2
+   ],
+   "title": "twist"
+  }
+ ],
+ "style": "2.5d_cartoon"
+}
