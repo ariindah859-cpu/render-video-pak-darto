@@ -1,4 +1,4 @@
-name: render-jerigen-nanas
+name: render-tali-air
 on:
   push:
     branches: [main]
@@ -6,10 +6,10 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: render-jerigen-nanas
+  group: render-tali-air
   cancel-in-progress: false
 env:
-  TOTAL_FRAMES: "2932"
+  TOTAL_FRAMES: "2837"
   CHUNKS: "12"
   # Dunia tumpangsari berat: inisialisasi bisa >45 dtk di runner (pelajaran rumpun bambu)
   PRODUCER_PLAYER_READY_TIMEOUT_MS: "180000"
@@ -42,11 +42,11 @@ jobs:
           name: test-segment
           path: out/
           retention-days: 7
-      - name: Publish test result to render-output-jerigen-nanas branch
+      - name: Publish test result to render-output-tali-air branch
         run: |
           cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git add -A && git commit -qm "test segment frames 60-179"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-jerigen-nanas
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-tali-air
   render-chunks:
     needs: test-segment
     runs-on: ubuntu-latest
@@ -91,8 +91,8 @@ jobs:
           ffmpeg -y -v error -f concat -safe 0 -i list.txt -vf scale=1080:1920:flags=lanczos -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -r 30 out/silent-1080.mp4
           cp chunks/*.timing.json out/ || true
           ffprobe -v error -show_entries format=duration,size -of csv=p=0 out/silent-1080.mp4
-      - name: Publish silent video to render-output-jerigen-nanas branch
+      - name: Publish silent video to render-output-tali-air branch
         run: |
           cd out && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git add -A && git commit -qm "silent 1080x1920 assembled from 12 chunks"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-jerigen-nanas
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:render-output-tali-air
